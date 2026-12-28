@@ -1,0 +1,59 @@
+﻿arm,metric,status,unit,n_each,support,S42,S142,S242,mean,sample_sd,source_member,definition
+E,alpha_initial,observed,scalar,1,epoch 0,0.0001,0.0001,0.0001,0.0001,0,E/S{seed}/E/alpha_history.csv,恒等残差支路初始系数。
+E,alpha_final,observed,scalar,1,epoch 60,-0.00494021689519,-0.00583719881251,0.00622876500711,-0.0015162169002,0.00672232866635,E/S{seed}/E/alpha_history.csv,第 60 轮结束的可学习残差系数。
+E,develop_pore_gate,observed,sigmoid,21,"21 weak pores, 16 backgrounds",0.506446566837,0.51459456725,0.515922492108,0.512321208732,0.00513073183381,E/S{seed}/Visual/layer_responses.csv,含孔图孔心 1r 内 13 个等间隔网格采样点双线性插值并按孔平均。
+E,develop_annulus_gate,observed,sigmoid,21,"21 weak pores, 16 backgrounds",0.506649355094,0.512699323041,0.514569662866,0.511306113667,0.00413987838866,E/S{seed}/Visual/layer_responses.csv,含孔图同孔周围环带均值按孔平均，外半径为 32 个原像素，内半径取归档 control_inner。
+E,develop_pore_minus_annulus,observed,difference,21,"21 weak pores, 16 backgrounds",-0.000202788256638,0.00189524420883,0.00135282924203,0.00101509506474,0.00108902862103,E/S{seed}/Visual/layer_responses.csv,每孔的孔区门控均值减环带门控均值，再对 21 个孔取平均。
+E,develop_paired_residual,observed,normalized RMS,21,"21 weak pores, 16 backgrounds",0.000323014606427,0.000385193508991,0.000392238828347,0.000366815647922,3.80960307414e-05,E/S{seed}/Visual/applied_update.csv,孔内含孔图与配对空白图的残差张量差，取通道 RMS 后按孔区平均，除以同一模型浅层空白环带纹理尺度。
+E1,alpha_initial,observed,scalar,1,epoch 0,0.1,0.1,0.1,0.1,0,E1_G/E1/S{seed}/E1/alpha_history.csv,恒等残差支路初始系数。
+E1,alpha_final,observed,scalar,1,epoch 60,0.10179322958,0.103471338749,0.105241633952,0.103502067427,0.00172440754072,E1_G/E1/S{seed}/E1/alpha_history.csv,第 60 轮结束的可学习残差系数。
+E1,train_last_gate_mean,observed,ratio,7,"epoch 60, 7 sampled batches",0.502680727414,0.504809098584,0.506939930575,0.504809918858,0.00212960169924,E1_G/E1/S{seed}/E1/alpha_history.csv,训练门控均值。末轮七批全图统计，不能代替开发局部量。
+E1,train_last_residual_to_shallow,observed,ratio,7,"epoch 60, 7 sampled batches",0.0112156265282,0.011318203461,0.0113994004205,0.0113110768032,9.20939889871e-05,E1_G/E1/S{seed}/E1/alpha_history.csv,残差与浅层特征 L2 范数比的训练平均值。末轮七批全图统计，不能代替开发局部量。
+E1,develop_pore_gate,observed,sigmoid,21,"21 weak pores, 16 backgrounds",0.50378518492,0.504180326845,0.511085548489,0.506350353418,0.00410555581551,E1_G/E1/S{seed}/Visual/layer_responses.csv,含孔图孔心 1r 内 13 个等间隔网格采样点双线性插值并按孔平均。
+E1,develop_annulus_gate,observed,sigmoid,21,"21 weak pores, 16 backgrounds",0.502567793642,0.504660756815,0.510507847582,0.505912132679,0.00411528496065,E1_G/E1/S{seed}/Visual/layer_responses.csv,含孔图同孔周围环带均值按孔平均，外半径为 32 个原像素，内半径取归档 control_inner。
+E1,develop_pore_minus_annulus,observed,difference,21,"21 weak pores, 16 backgrounds",0.00121739127786,-0.000480429969817,0.000577700907044,0.000438220738361,0.000857461535788,E1_G/E1/S{seed}/Visual/layer_responses.csv,每孔的孔区门控均值减环带门控均值，再对 21 个孔取平均。
+E1,develop_paired_residual,observed,normalized RMS,21,"21 weak pores, 16 backgrounds",0.00671761886632,0.00668127936517,0.00648497689433,0.00662795837527,0.000125151579116,E1_G/E1/S{seed}/Visual/per_pore_mechanism.csv,孔内含孔图与配对空白图的残差张量差，取通道 RMS 后按孔区平均，除以同一模型浅层空白环带纹理尺度。
+F,alpha_initial,observed,scalar,1,epoch 0,0.1,0.1,0.1,0.1,0,F/F/S{seed}/F/alpha_history.csv,恒等残差支路初始系数。
+F,alpha_final,observed,scalar,1,epoch 60,0.101432874799,0.10236902535,0.103029876947,0.102277259032,0.000802446109391,F/F/S{seed}/F/alpha_history.csv,第 60 轮结束的可学习残差系数。
+F,train_last_gate_mean,observed,ratio,7,"epoch 60, 7 sampled batches",0.503272260938,0.502218118736,0.502978214196,0.502822864623,0.000543970645448,F/F/S{seed}/F/alpha_history.csv,训练门控均值。末轮七批全图统计，不能代替开发局部量。
+F,train_last_residual_to_shallow,observed,ratio,7,"epoch 60, 7 sampled batches",0.0110722389072,0.0109821538042,0.0110195582466,0.0110246503193,4.52579092632e-05,F/F/S{seed}/F/alpha_history.csv,残差与浅层特征 L2 范数比的训练平均值。末轮七批全图统计，不能代替开发局部量。
+F,develop_pore_gate,observed,sigmoid,21,"21 weak pores, 16 backgrounds",0.503835005668,0.500160839337,0.505118031798,0.503037958935,0.00257291700108,F/F/S{seed}/Visual/layer_responses.csv,含孔图孔心 1r 内 13 个等间隔网格采样点双线性插值并按孔平均。
+F,develop_annulus_gate,observed,sigmoid,21,"21 weak pores, 16 backgrounds",0.503371119499,0.501700182756,0.505628094787,0.503566465681,0.00197122888792,F/F/S{seed}/Visual/layer_responses.csv,含孔图同孔周围环带均值按孔平均，外半径为 32 个原像素，内半径取归档 control_inner。
+F,develop_pore_minus_annulus,observed,difference,21,"21 weak pores, 16 backgrounds",0.000463886169166,-0.00153934341844,-0.000510062988884,-0.000528506746052,0.00100174214461,F/F/S{seed}/Visual/layer_responses.csv,每孔的孔区门控均值减环带门控均值，再对 21 个孔取平均。
+F,develop_paired_residual,observed,normalized RMS,21,"21 weak pores, 16 backgrounds",0.00651350777599,0.00650892146332,0.00628172649077,0.00643471857669,0.000132514875891,F/F/S{seed}/Visual/per_pore_mechanism.csv,孔内含孔图与配对空白图的残差张量差，取通道 RMS 后按孔区平均，除以同一模型浅层空白环带纹理尺度。
+H0,alpha_initial,observed,scalar,1,epoch 0,0.1,0.1,0.1,0.1,0,HHI/H0/S{seed}/H0/alpha_history.csv,恒等残差支路初始系数。
+H0,alpha_final,observed,scalar,1,epoch 60,0.101372547448,0.105273589492,0.104932636023,0.103859590987,0.00216057897177,HHI/H0/S{seed}/H0/alpha_history.csv,第 60 轮结束的可学习残差系数。
+H0,train_last_gate_mean,observed,ratio,7,"epoch 60, 7 sampled batches",0.501809179783,0.506853171757,0.506311987128,0.504991446223,0.00276917586492,HHI/H0/S{seed}/H0/alpha_history.csv,训练门控均值。末轮七批全图统计，不能代替开发局部量。
+H0,train_last_residual_to_shallow,observed,ratio,7,"epoch 60, 7 sampled batches",0.0112003323489,0.0117968064068,0.0114360955943,0.0114777447833,0.000300410247221,HHI/H0/S{seed}/H0/alpha_history.csv,残差与浅层特征 L2 范数比的训练平均值。末轮七批全图统计，不能代替开发局部量。
+H0,develop_pore_gate,not_recorded,未记录,0,unavailable,未记录,未记录,未记录,未记录,未记录,HHI/Visual/S{seed} + HHI/H0/S{seed}/H0/alpha_history.csv,未保存 21 孔完整门控或残差图。历史选例仅有步长 4、16 响应，不以训练全图值代替。
+H0,develop_annulus_gate,not_recorded,未记录,0,unavailable,未记录,未记录,未记录,未记录,未记录,HHI/Visual/S{seed} + HHI/H0/S{seed}/H0/alpha_history.csv,未保存 21 孔完整门控或残差图。历史选例仅有步长 4、16 响应，不以训练全图值代替。
+H0,develop_pore_minus_annulus,not_recorded,未记录,0,unavailable,未记录,未记录,未记录,未记录,未记录,HHI/Visual/S{seed} + HHI/H0/S{seed}/H0/alpha_history.csv,未保存 21 孔完整门控或残差图。历史选例仅有步长 4、16 响应，不以训练全图值代替。
+H0,develop_paired_residual,not_recorded,未记录,0,unavailable,未记录,未记录,未记录,未记录,未记录,HHI/Visual/S{seed} + HHI/H0/S{seed}/H0/alpha_history.csv,未保存 21 孔完整门控或残差图。历史选例仅有步长 4、16 响应，不以训练全图值代替。
+H,alpha_initial,observed,scalar,1,epoch 0,0.1,0.1,0.1,0.1,0,HHI/H/S{seed}/H/alpha_history.csv,恒等残差支路初始系数。
+H,alpha_final,observed,scalar,1,epoch 60,0.103524208069,0.102650277317,0.104895606637,0.103690030674,0.00113181217153,HHI/H/S{seed}/H/alpha_history.csv,第 60 轮结束的可学习残差系数。
+H,train_last_gate_mean,observed,ratio,7,"epoch 60, 7 sampled batches",0.5052602802,0.503317458289,0.506242266723,0.504940001738,0.00148847566805,HHI/H/S{seed}/H/alpha_history.csv,训练门控均值。末轮七批全图统计，不能代替开发局部量。
+H,train_last_residual_to_shallow,observed,ratio,7,"epoch 60, 7 sampled batches",0.0117189894829,0.0112369406436,0.0114554961079,0.0114704754115,0.000241373270117,HHI/H/S{seed}/H/alpha_history.csv,残差与浅层特征 L2 范数比的训练平均值。末轮七批全图统计，不能代替开发局部量。
+H,develop_pore_gate,not_recorded,未记录,0,unavailable,未记录,未记录,未记录,未记录,未记录,HHI/Visual/S{seed} + HHI/H/S{seed}/H/alpha_history.csv,未保存 21 孔完整门控或残差图。历史选例仅有步长 4、16 响应，不以训练全图值代替。
+H,develop_annulus_gate,not_recorded,未记录,0,unavailable,未记录,未记录,未记录,未记录,未记录,HHI/Visual/S{seed} + HHI/H/S{seed}/H/alpha_history.csv,未保存 21 孔完整门控或残差图。历史选例仅有步长 4、16 响应，不以训练全图值代替。
+H,develop_pore_minus_annulus,not_recorded,未记录,0,unavailable,未记录,未记录,未记录,未记录,未记录,HHI/Visual/S{seed} + HHI/H/S{seed}/H/alpha_history.csv,未保存 21 孔完整门控或残差图。历史选例仅有步长 4、16 响应，不以训练全图值代替。
+H,develop_paired_residual,not_recorded,未记录,0,unavailable,未记录,未记录,未记录,未记录,未记录,HHI/Visual/S{seed} + HHI/H/S{seed}/H/alpha_history.csv,未保存 21 孔完整门控或残差图。历史选例仅有步长 4、16 响应，不以训练全图值代替。
+H,PPDS_train_class_accuracy,observed,fraction,132,"epoch 60, 66 pairs, 132 scores",0.992424242424,1,0.992424242424,0.994949494949,0.00437386567568,HHI/H/S{seed}/H/alpha_history.csv,末轮 66 对，真双孔 logit > 0 且宽单孔按 logit ≤ 0 分类。每个位置的正负两图分别计正确数，非检测器召回。
+H,PPDS_train_correct_count,observed,count,132,"epoch 60, 132 scores",131,132,131,131.333333333,0.57735026919,HHI/H/S{seed}/H/alpha_history.csv,末轮 PPDS 二分类正确数。
+H,PPDS_gradient_ratio_median,observed,norm ratio,180,180 sampled batches,0.000484725780552,0.000700586359017,0.000318399237585,0.000501237125718,0.000191627809402,HHI/H/S{seed}/H/ppds_gradients.csv,裁剪前，加权 PPDS 与检测损失在共享主干上的梯度范数之比，60 轮各选三批，逐种子取中位数。
+H,PPDS_gradient_cosine_mean,observed,cosine,180,180 sampled batches,-0.00269839473379,-0.0134179356251,-0.0130684922993,-0.00972827421939,0.00609056088107,HHI/H/S{seed}/H/ppds_gradients.csv,加权辅助梯度和检测梯度在共享主干上的余弦均值。
+I,alpha_initial,observed,scalar,1,epoch 0,0.1,0.1,0.1,0.1,0,HHI/I/S{seed}/I/alpha_history.csv,恒等残差支路初始系数。
+I,alpha_final,observed,scalar,1,epoch 60,0.100291028619,0.101835824549,0.103389874101,0.10183890909,0.00154942504366,HHI/I/S{seed}/I/alpha_history.csv,第 60 轮结束的可学习残差系数。
+I,train_last_gate_mean,observed,ratio,7,"epoch 60, 7 sampled batches",0.500429442951,0.501364435468,0.504921087197,0.502238321872,0.00236991035558,HHI/I/S{seed}/I/alpha_history.csv,训练门控均值。末轮七批全图统计，不能代替开发局部量。
+I,train_last_residual_to_shallow,observed,ratio,7,"epoch 60, 7 sampled batches",0.0108828404918,0.0109173546412,0.0110617466271,0.0109539805867,9.49102008278e-05,HHI/I/S{seed}/I/alpha_history.csv,残差与浅层特征 L2 范数比的训练平均值。末轮七批全图统计，不能代替开发局部量。
+I,develop_pore_gate,not_recorded,未记录,0,unavailable,未记录,未记录,未记录,未记录,未记录,HHI/Visual/S{seed} + HHI/I/S{seed}/I/alpha_history.csv,未保存 21 孔完整门控或残差图。历史选例仅有步长 4、16 响应，不以训练全图值代替。
+I,develop_annulus_gate,not_recorded,未记录,0,unavailable,未记录,未记录,未记录,未记录,未记录,HHI/Visual/S{seed} + HHI/I/S{seed}/I/alpha_history.csv,未保存 21 孔完整门控或残差图。历史选例仅有步长 4、16 响应，不以训练全图值代替。
+I,develop_pore_minus_annulus,not_recorded,未记录,0,unavailable,未记录,未记录,未记录,未记录,未记录,HHI/Visual/S{seed} + HHI/I/S{seed}/I/alpha_history.csv,未保存 21 孔完整门控或残差图。历史选例仅有步长 4、16 响应，不以训练全图值代替。
+I,develop_paired_residual,not_recorded,未记录,0,unavailable,未记录,未记录,未记录,未记录,未记录,HHI/Visual/S{seed} + HHI/I/S{seed}/I/alpha_history.csv,未保存 21 孔完整门控或残差图。历史选例仅有步长 4、16 响应，不以训练全图值代替。
+G,PCAS_stage0_gradient_ratio_mean,observed,norm ratio,60,60 first batches,0.00341351394503,0.00158213818928,0.00192390683017,0.00230651965483,0.000973796036074,E1_G/G/S{seed}/G/center_history.csv,每轮首批，裁剪前 0.1 倍中心损失与检测损失在 backbone.stages[0] 的梯度范数之比，取 60 个值的均值。
+G,PCAS_stage0_gradient_ratio_median,observed,norm ratio,60,60 first batches,0.00116095348494,0.000812498474261,0.00129794835811,0.00109046677244,0.000250283199422,E1_G/G/S{seed}/G/center_history.csv,每轮首批，裁剪前 0.1 倍中心损失与检测损失在 backbone.stages[0] 的梯度范数之比，取 60 个值的中位数。
+G,PCAS_peak_positive,observed,count,21,21 paired positions,1,0,0,0.333333333333,0.57735026919,E1_G/G/S{seed}/Visual/per_pore_mechanism.csv,开发孤立弱孔上 1r 范围内存在 sigmoid ≥ 0.5 峰的图数。只用作机制诊断。
+G,PCAS_peak_blank,observed,count,21,21 paired positions,0,0,0,0,0,E1_G/G/S{seed}/Visual/per_pore_mechanism.csv,同坐标配对空白上 1r 范围内存在 sigmoid ≥ 0.5 峰的图数。只用作机制诊断。
+G,PCAS_pairs_with_two_peaks,observed,count,1080,1080 scenes,72,56,57,61.6666666667,8.96288643983,E1_G/G/S{seed}/Visual/panel_peak_scenes.csv,真双孔 1r 独立双峰。Sigmoid ≥ 0.5，3×3 局部最大值，八连通平台只计一个峰。与正式检测评分分开。
+G,PCAS_wide_with_two_virtual_peaks,observed,count,1080,1080 scenes,39,14,56,36.3333333333,21.1266025033,E1_G/G/S{seed}/Visual/panel_peak_scenes.csv,宽单孔虚拟双孔位双峰。Sigmoid ≥ 0.5，3×3 局部最大值，八连通平台只计一个峰。与正式检测评分分开。
+G,PCAS_wide_with_two_neighborhood_peaks,observed,count,1080,1080 scenes,58,20,60,46,22.5388553392,E1_G/G/S{seed}/Visual/panel_peak_scenes.csv,宽单孔 3r 内至少两峰。Sigmoid ≥ 0.5，3×3 局部最大值，八连通平台只计一个峰。与正式检测评分分开。
+G,PCAS_blank_peaks,observed,count,40,40 blanks,50,26,26,34,13.8564064606,E1_G/G/S{seed}/Visual/panel_blank_peaks.csv,面板共享空白峰总数。Sigmoid ≥ 0.5，3×3 局部最大值，八连通平台只计一个峰。与正式检测评分分开。
