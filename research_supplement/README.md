@@ -1,6 +1,6 @@
 # 焊缝射线图像气孔检测｜研究补充材料
 
-**Pore_RT · 中文论文第二版 · 七批归档 · 2026-12-28**
+**Pore_RT · 中文论文第二版 · 八批归档 · 2026-12-28**
 
 本目录用于追溯弱气孔检测与近邻单双孔分辨实验。论文主分析采用受控模拟射线图像，使用灰度 384 × 384 输入和 D-FINE-N 检测器。冻结分析日期为 2026-12-18。后续实验与主分析分开报告。
 
@@ -10,7 +10,7 @@
 
 主分析覆盖 11 个方案、每个方案 3 个训练种子。此目录支持核对已归档的统计量、逐项计数和图表。完整训练与推理还需取得授权数据、权重及匹配的工程环境。论文没有据此报告真实工业底片独立盲测性能。
 
-七批共 416 个登记文件，含 409 个内容文件和 7 份校验清单。README 单独维护。第 6 节给出当前版本的核验方法。批次报告和旧索引保留原始登记状态。
+八批共 431 个登记文件，含 423 个内容文件和 8 份校验清单。README 单独维护。第 6 节给出当前版本的核验方法。批次报告和旧索引保留原始登记状态。
 
 ## 1. 原始数据与处理后数据
 
@@ -41,6 +41,8 @@ Get-FileHash -Algorithm SHA256 -LiteralPath "已授权的归档文件路径"
 |统计与制图|[逐项计数核查](code/batch03/check_counts.py) · [图表重绘入口](figures/batch05/replay.py) · [制表程序](figures/batch05/Plotting_Scripts/tables.py)|
 
 源码来源和原文件名分别见[第二批](code/batch02/sources.csv)、[第四批](code/batch04/sources.csv)、[第五批](code/batch05/sources.csv)。同名脚本可能属于不同实验阶段。训练前应在独立副本按原目录恢复匹配版本，核实第三方许可和本地改动。[训练与推理参数示例](BATCH_02.md)需配合对应的原工程、预检文件和数据使用。禁止直接向历史结果目录写入。
+
+[工程清单](code/08_inventory.csv) · [源码恢复与 H 方案运行步骤](code/08_workflow.md) · [训练锁复核](configs/08_locks.csv)
 
 **工程核查范围**　[RT10 复查记录](evaluation/07_review.csv)对应 31 个提示。265 个 Python 文件与 14 个 Shell 文件通过语法检查，另有 44 个文件仅核对摘要。[运行环境检查](evaluation/07_rt11_runtime.csv)验证了 CPU 算子。依赖和[历史路径](evaluation/07_rt11_paths.csv)仍需逐入口确认。
 
@@ -354,11 +356,13 @@ Get-FileHash -Algorithm SHA256 -LiteralPath "已授权的归档文件路径"
 
 ## 6. 软件环境与复现步骤
 
-### 当前七批合并版核验
+[P40 软件版本与独立重建步骤](environment/08_setup.md) · [第八批工程覆盖范围](BATCH_08.md)
 
-下载仓库 ZIP 并解压，进入 research_supplement，在地址栏输入 powershell 后回车。复制以下整段，使用 Python 3 标准库只读核验。成功时显示 `OK 416 registered files including 7 manifests`。此检查不读取外部归档，也不运行模型。
+### 当前八批合并版核验
 
-第一批清单保留 GAPS.md 的初版摘要。下方程序先检查七份清单，再对 GAPS.md 使用本版 SHA-256，其余文件沿用原摘要。单独运行旧版 code/verify.py、check_archive.py 或第一批清单会报告 GAPS.md 差异。若当前命令报错，请检查下载版本、遗漏及换行变化，不要重新生成摘要覆盖原记录。
+下载仓库 ZIP 并解压，进入 research_supplement，在地址栏输入 powershell 后回车。复制以下整段，使用 Python 3 标准库只读核验。成功时显示 `OK 431 registered files including 8 manifests`。此检查不读取外部归档，也不运行模型。
+
+第一批清单保留 GAPS.md 的初版摘要。下方程序先检查八份清单，再对 GAPS.md 使用本版 SHA-256，其余文件沿用原摘要。单独运行旧版 code/verify.py、check_archive.py 或第一批清单会报告 GAPS.md 差异。若当前命令报错，请检查下载版本、遗漏及换行变化，不要重新生成摘要覆盖原记录。
 
 ```powershell
 @'
@@ -373,7 +377,8 @@ manifests = {'SHA256SUMS': '37d3a3dc25d402f119e43d7144882aac6a1a6e8f2920773bfabf
              'SHA256SUMS_04': 'd404ccf9e5e5248218d79531bd3701c5914ecff04427b58989c28dd4821faabe',
              'SHA256SUMS_05': '34f93a12b2bbf6b5567aa404ca26d03726aa84632d357600016b8fa09bb4b030',
              'SHA256SUMS_06': '45dd73761c9876262d9da5242f63a6f1df138fe8969e0c9bceb693517101d9c6',
-             'SHA256SUMS_07': '2bf51c69b38b3c90c87bac4e2cd045851e006ccda6ad9709bcf6083f6f4251ea'}
+             'SHA256SUMS_07': '2bf51c69b38b3c90c87bac4e2cd045851e006ccda6ad9709bcf6083f6f4251ea',
+             'SHA256SUMS_08': '2d4c9d59dbebe078efc8b7f84abf360cbf125b1bf5dfbc2695f1c435e65b6f9c'}
 seen = set()
 for name, digest in manifests.items():
     raw = Path(name).read_bytes()
@@ -385,18 +390,18 @@ for name, digest in manifests.items():
         seen.add(rel)
         data = Path(rel).read_bytes()
         if rel == 'GAPS.md':
-            expected = '09994bf76e9d59eb20a196a93f8d1e1d62699def7ec2a889d295f20130d626cf'
+            expected = 'b7fad4a4ab7dac9b882c4869ff477c89d38f4c88536f308dcc73b58e8f957902'
 
         check(data, expected, rel)
-if len(seen) != 409 or 'GAPS.md' not in seen:
+if len(seen) != 423 or 'GAPS.md' not in seen:
     raise SystemExit('Unexpected file count')
-print('OK 416 registered files including 7 manifests')
+print('OK 431 registered files including 8 manifests')
 '@ | py -3 -B -
 ```
 
 ### 按需核对实验统计
 
-在同一目录运行下表命令。各脚本只核对所属批次的固定输入。第五、六批脚本读取原汇总中的 53 份日志，独立补回的 B_S42 由上方七批命令核验。
+在同一目录运行下表命令。各脚本只核对所属批次的固定输入。第五、六批脚本读取原汇总中的 53 份日志，独立补回的 B_S42 由上方八批命令核验。
 
 |PowerShell 命令|核查范围|
 |---|---|
@@ -427,7 +432,7 @@ $python = Join-Path $envDir "Scripts\python.exe"
 
 [已知问题与处理状态](GAPS.md)列出已解决、部分解决和未解决事项，附失败证据及负结果。引用数据时请区分文件完整性、实验可运行性与独立验证。
 
-## 附录 · 七批交付记录
+## 附录 · 八批交付记录
 
 |批次|文件数（含清单）|材料说明|清单|
 |---|---:|---|---|
@@ -438,3 +443,4 @@ $python = Join-Path $envDir "Scripts\python.exe"
 |05|99|[中文第二版图表、脚本及扩展实验](BATCH_05.md)|[SHA256SUMS_05](SHA256SUMS_05)|
 |06|27|[本机核查与新增逐轮日志](BATCH_06.md)|[SHA256SUMS_06](SHA256SUMS_06)|
 |07|20|[NAS 核查、补回日志与配置、数据划分及工程检查](BATCH_07.md)|[SHA256SUMS_07](SHA256SUMS_07)|
+|08|15|[工程源码、训练锁及环境快照](BATCH_08.md)|[SHA256SUMS_08](SHA256SUMS_08)|
