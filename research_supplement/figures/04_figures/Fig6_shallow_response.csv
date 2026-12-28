@@ -1,0 +1,5 @@
+﻿model,seed,image_id,registered_change,maximum_display,sha256,feature_file,blank_id,module,stride
+B,142,SIM_G099_single_ellipse,0.5443929224904115,1.0071429014205933,0a2f86256ad04197650bac31d3922d4fd8c3d9aac0eea18d67ae3a59f780fcea,F/S142/Visual/normalized_maps/B_SIM_G099_single_ellipse.npz,SIM_G099_blank,backbone.stages.0 (E: backbone.mlce input; same pre-enhancement tensor),4
+C,142,SIM_G099_single_ellipse,0.5479619260677534,1.0071429014205933,00211ac8e8141b4733a4e1c320f05b3a1297d106769ee9cf868727262ec7fcc8,F/S142/Visual/normalized_maps/C_SIM_G099_single_ellipse.npz,SIM_G099_blank,backbone.stages.0 before enhancement,4
+E1,142,SIM_G099_single_ellipse,0.5471667992106982,1.0071429014205933,2b22a46ce5098b38cdc6f847379b5a1f366eec3685b886f550944c5c32790584,F/S142/Visual/normalized_maps/E1_SIM_G099_single_ellipse.npz,SIM_G099_blank,backbone.stages.0 (before enhancement),4
+F,142,SIM_G099_single_ellipse,0.5495916018745408,1.0071429014205933,338dd059c0deafa21907df6be54688d60e841ba1f798fec2c81de43dff1905c0,F/S142/Visual/normalized_maps/F_SIM_G099_single_ellipse.npz,SIM_G099_blank,backbone.stages.0 before enhancement,4
