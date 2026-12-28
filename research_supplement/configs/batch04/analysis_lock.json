@@ -1,0 +1,202 @@
+{
+  "snapshot": "2026-12-18",
+  "type": "simulated_development_only",
+  "seeds": [
+    42,
+    142,
+    242
+  ],
+  "arms": [
+    "B",
+    "C",
+    "D",
+    "E",
+    "E1",
+    "F",
+    "G",
+    "H0",
+    "H",
+    "N60-B",
+    "I"
+  ],
+  "main_sources": {
+    "E": "E/S{seed}/Evaluation",
+    "G": "EG/G/S{seed}/Evaluation",
+    "others": "HHI/{arm}/S{seed}/Evaluation",
+    "directory_alias": {
+      "N60-B": "N60B"
+    },
+    "inputs": [
+      "per_scene.csv",
+      "blank_fp.csv",
+      "dev_films.csv",
+      "weak104.csv",
+      "calibration.json",
+      "froc_state_{arm}.npz",
+      "froc_points.csv"
+    ],
+    "additional_panel_geometry": "PANEL/design/panel/conditions.csv",
+    "E_G_reconstruction": "../panel/{arm}/predictions.npz"
+  },
+  "main_matching": {
+    "coordinates": "original image, pixel centres",
+    "centre": "((x0+x1-1)/2,(y0+y1-1)/2)",
+    "valid_box": "x1>x0 and y1>y0",
+    "admissible": "distance/r <= 1",
+    "assignment": "one-to-one, maximum cardinality then minimum total normalized distance",
+    "iou_gate": false,
+    "panel_radius": "radius of one constituent pore",
+    "wide_radius": "sqrt(wide_a*wide_b)",
+    "wide_local_count": "number within 3r of anchor",
+    "panel_correct": "pair_two and wide_correct_single",
+    "exact_joint": "pair_correct and pair_local_count==2"
+  },
+  "calibration": {
+    "stage": "development_blanks",
+    "n": 20,
+    "max_total_fp": 20,
+    "per_model_per_seed": true,
+    "operator": ">=",
+    "tie_rule": "retain a whole score group, maximum attainable count <= target",
+    "frozen_table": "02_master_tables/table1_operating_points.csv",
+    "bootstrap_recalibration": false
+  },
+  "development": {
+    "backgrounds": [
+      "SIM_G010",
+      "SIM_G017",
+      "SIM_G029",
+      "SIM_G032",
+      "SIM_G035",
+      "SIM_G038",
+      "SIM_G042",
+      "SIM_G044",
+      "SIM_G047",
+      "SIM_G048",
+      "SIM_G051",
+      "SIM_G053",
+      "SIM_G059",
+      "SIM_G060",
+      "SIM_G062",
+      "SIM_G063",
+      "SIM_G068",
+      "SIM_G077",
+      "SIM_G086",
+      "SIM_G099"
+    ],
+    "films": 240,
+    "pores": 420,
+    "weak": 104,
+    "isolated_weak": 21,
+    "multi_weak": 83,
+    "weak_cnr_cut": 0.8275460247153593,
+    "unknown_weak": 125,
+    "precision": "tp/(tp+fp)",
+    "f1": "2*tp/(n_gt+tp+fp)",
+    "dev_fp": "fp/240",
+    "count_mae": "sum(abs(n_pred_i-n_gt_i))/240"
+  },
+  "panel": {
+    "backgrounds": [
+      "N60CF_G001",
+      "N60CF_G002",
+      "N60CF_G003",
+      "N60CF_G004",
+      "N60CF_G005",
+      "N60CF_G006",
+      "N60CF_G007",
+      "N60CF_G008",
+      "N60CF_G009",
+      "N60CF_G010",
+      "N60CF_G011",
+      "N60CF_G012",
+      "N60CF_G013",
+      "N60CF_G014",
+      "N60CF_G015",
+      "N60CF_G016",
+      "N60CF_G017",
+      "N60CF_G018",
+      "N60CF_G019",
+      "N60CF_G020",
+      "N60CF_G021",
+      "N60CF_G022",
+      "N60CF_G023",
+      "N60CF_G024",
+      "N60CF_G025",
+      "N60CF_G026",
+      "N60CF_G027",
+      "N60CF_G028",
+      "N60CF_G029",
+      "N60CF_G030",
+      "N60CF_G031",
+      "N60CF_G032",
+      "N60CF_G033",
+      "N60CF_G034",
+      "N60CF_G035",
+      "N60CF_G036",
+      "N60CF_G037",
+      "N60CF_G038",
+      "N60CF_G039",
+      "N60CF_G040"
+    ],
+    "spacing_d": [
+      0.55,
+      0.85,
+      1.1
+    ],
+    "sigma_px": [
+      0.6,
+      1.0,
+      1.6
+    ],
+    "pairs_each": 120,
+    "pairs_total": 1080,
+    "blank_n_shared": 40,
+    "clue_subset": 25,
+    "identical_subset": 29,
+    "same_backgrounds_as_retrospective": true
+  },
+  "froc": {
+    "denominator": 240,
+    "operating_points": [
+      0.25,
+      0.5,
+      1,
+      2
+    ],
+    "max_total_fp": [
+      60,
+      120,
+      240,
+      480
+    ],
+    "curve_step_total_fp": 1,
+    "rule": "last attainable archived state with total_fp <= budget",
+    "bootstrap_recalibration": true,
+    "routine": "HHI/method/frozen/froc_e.py::resample"
+  },
+  "bootstrap": {
+    "draws": 20000,
+    "generator": "numpy.random.default_rng",
+    "seed": 20261213,
+    "order": [
+      40,
+      20
+    ],
+    "counts": "rng.multinomial(n, numpy.full(n,1/n), size=20000)",
+    "unit": "one background with all repeated scenes, arms and seeds",
+    "indices": "zero-based bootstrap_index in table1_background_counts.csv",
+    "estimate": "sum numerators / sum denominators per seed, then unweighted mean across paired seeds",
+    "ci": "percentile 2.5 and 97.5, numpy linear quantiles, exclude undefined draws",
+    "sd_ddof": 1,
+    "multiple_testing_adjustment": false,
+    "unit_fraction_display": "100 times difference for percentage points, no scaling for errors per image"
+  },
+  "exclusions": [
+    "IoU histories except table5 part B and explicitly labelled historical strata",
+    "real RT",
+    "J1",
+    "J2",
+    "K"
+  ]
+}

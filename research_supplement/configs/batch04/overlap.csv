@@ -1,0 +1,11 @@
+﻿a,b,n_a,n_b,shared_background_ids
+development,panel,20,40,0
+development,panel_blank,20,40,0
+development,train15,20,15,0
+development,train60,20,60,0
+panel,panel_blank,40,40,40
+panel,train15,40,15,0
+panel,train60,40,60,0
+panel_blank,train15,40,15,0
+panel_blank,train60,40,60,0
+train15,train60,15,60,15
