@@ -1,0 +1,6 @@
+# Observed on Windows / CPython 3.12.7 for the v2 paper replay.
+numpy==2.5.3
+pandas==2.3.3
+scipy==1.18.1
+matplotlib==3.11.2
+Pillow==12.3.0

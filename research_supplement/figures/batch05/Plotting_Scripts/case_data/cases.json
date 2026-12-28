@@ -1,0 +1,1469 @@
+{
+  "Fig2": [
+    "SIM_G097_A01",
+    "SIM_G097_A10",
+    "SIM_G055_A07"
+  ],
+  "donors": [
+    {
+      "pair_id": "SIM_G055_A07",
+      "group_id": "SIM_G055",
+      "pores": 5,
+      "B_donors": [
+        {
+          "image_id": "SIM_G019_single_donor",
+          "instance_id": "1"
+        },
+        {
+          "image_id": "SIM_G025_single_donor",
+          "instance_id": "1"
+        },
+        {
+          "image_id": "SIM_G081_single_donor",
+          "instance_id": "1"
+        },
+        {
+          "image_id": "SIM_G036_single_donor",
+          "instance_id": "1"
+        },
+        {
+          "image_id": "SIM_G081_single_donor",
+          "instance_id": "1"
+        }
+      ],
+      "B_donor_namespace": 202611250500,
+      "C_source": "unchanged_first_round_C",
+      "physics_sha256": "093d6e86bede4bed28ca64f8116e83a731414890bd89cbb00fa6815ad6787ce5",
+      "paste_sha256": "cbe4ed7e27464cd539da0eb3c536d0a2c2cf3fc69916c2423718cf0acdc133aa"
+    },
+    {
+      "pair_id": "SIM_G097_A01",
+      "group_id": "SIM_G097",
+      "pores": 1,
+      "B_donors": [
+        {
+          "image_id": "SIM_G054_single_donor",
+          "instance_id": "1"
+        }
+      ],
+      "B_donor_namespace": 202611250500,
+      "C_source": "unchanged_first_round_C",
+      "physics_sha256": "2c8c51831e83e57b4cf2914d228e39848e491b3d4ced119c8a1182e4ee6ba8d2",
+      "paste_sha256": "4df41a1f41372d49725bc227efbafc24921b27b3863e60c3c8869ee7749dfa91"
+    },
+    {
+      "pair_id": "SIM_G097_A10",
+      "group_id": "SIM_G097",
+      "pores": 2,
+      "B_donors": [
+        {
+          "image_id": "SIM_G089_single_donor",
+          "instance_id": "1"
+        },
+        {
+          "image_id": "SIM_G056_single_donor",
+          "instance_id": "1"
+        }
+      ],
+      "B_donor_namespace": 202611250500,
+      "C_source": "unchanged_first_round_C",
+      "physics_sha256": "03bde147e1044d910b282f4fdbc1d79cd0b5fb26a28ea11e10f75f8d377a5391",
+      "paste_sha256": "2a739790e418e95a9c2d6b75a246408d9ce48be81bd3f2d1fb040665ddb8d204"
+    }
+  ],
+  "Fig4": [
+    {
+      "group_id": "N60CF_G023",
+      "block_id": "N60CF_G023_pair110",
+      "ratio": "0.55",
+      "psf": "0.6",
+      "pair_id": "N60CF_G023_pair110_R055_B06_pair",
+      "wide_id": "N60CF_G023_pair110_R055_B06_wide",
+      "blank_id": "N60CF_G023_blank",
+      "polarity": "1",
+      "cx": "66.98326633573124",
+      "cy": "54.850027182078975",
+      "radius": "1.5",
+      "angle_deg": "7.595249202025571",
+      "x1": "66.16550447062751",
+      "y1": "54.740983466157076",
+      "x2": "67.80102820083498",
+      "y2": "54.959070898000874",
+      "wide_a": "2.0348525745124637",
+      "wide_b": "1.5",
+      "background_seed": "202612161022",
+      "input_reference_cnr": "1.7",
+      "gen_noise_sigma": "0.014122017311233505",
+      "pre_psf_pore_amplitude_DN": "6.121894504419724",
+      "pre_psf_wide_mass_DN": "62.313308398223604",
+      "pre_psf_pair_mass_DN": "62.313308398223604",
+      "pair_expected_peak_DN": "6.3422682369938865",
+      "wide_expected_peak_DN": "6.790800334303099",
+      "reused_pair": "0",
+      "specific_clue": "0",
+      "pair_wide_same_pixels": "0",
+      "raw_dip_z": "-0.5176622408994869"
+    },
+    {
+      "group_id": "N60CF_G023",
+      "block_id": "N60CF_G023_pair110",
+      "ratio": "0.55",
+      "psf": "1.0",
+      "pair_id": "N60CF_G023_pair110_R055_B10_pair",
+      "wide_id": "N60CF_G023_pair110_R055_B10_wide",
+      "blank_id": "N60CF_G023_blank",
+      "polarity": "1",
+      "cx": "66.98326633573124",
+      "cy": "54.850027182078975",
+      "radius": "1.5",
+      "angle_deg": "7.595249202025571",
+      "x1": "66.16550447062751",
+      "y1": "54.740983466157076",
+      "x2": "67.80102820083498",
+      "y2": "54.959070898000874",
+      "wide_a": "2.0348525745124637",
+      "wide_b": "1.5",
+      "background_seed": "202612161022",
+      "input_reference_cnr": "1.7",
+      "gen_noise_sigma": "0.014122017311233505",
+      "pre_psf_pore_amplitude_DN": "6.121894504419724",
+      "pre_psf_wide_mass_DN": "62.313308398223604",
+      "pre_psf_pair_mass_DN": "62.313308398223604",
+      "pair_expected_peak_DN": "4.512106704633519",
+      "wide_expected_peak_DN": "4.643364908525788",
+      "reused_pair": "0",
+      "specific_clue": "0",
+      "pair_wide_same_pixels": "0",
+      "raw_dip_z": "-0.3176817093702306"
+    },
+    {
+      "group_id": "N60CF_G023",
+      "block_id": "N60CF_G023_pair110",
+      "ratio": "0.55",
+      "psf": "1.6",
+      "pair_id": "N60CF_G023_pair110_R055_B16_pair",
+      "wide_id": "N60CF_G023_pair110_R055_B16_wide",
+      "blank_id": "N60CF_G023_blank",
+      "polarity": "1",
+      "cx": "66.98326633573124",
+      "cy": "54.850027182078975",
+      "radius": "1.5",
+      "angle_deg": "7.595249202025571",
+      "x1": "66.16550447062751",
+      "y1": "54.740983466157076",
+      "x2": "67.80102820083498",
+      "y2": "54.959070898000874",
+      "wide_a": "2.0348525745124637",
+      "wide_b": "1.5",
+      "background_seed": "202612161022",
+      "input_reference_cnr": "1.7",
+      "gen_noise_sigma": "0.014122017311233505",
+      "pre_psf_pore_amplitude_DN": "6.121894504419724",
+      "pre_psf_wide_mass_DN": "62.313308398223604",
+      "pre_psf_pair_mass_DN": "62.313308398223604",
+      "pair_expected_peak_DN": "2.6515276367603176",
+      "wide_expected_peak_DN": "2.675512523776249",
+      "reused_pair": "0",
+      "specific_clue": "0",
+      "pair_wide_same_pixels": "1",
+      "raw_dip_z": "-0.3087485163575579"
+    },
+    {
+      "group_id": "N60CF_G023",
+      "block_id": "N60CF_G023_pair110",
+      "ratio": "0.85",
+      "psf": "0.6",
+      "pair_id": "N60CF_G023_pair110_R085_B06_pair",
+      "wide_id": "N60CF_G023_pair110_R085_B06_wide",
+      "blank_id": "N60CF_G023_blank",
+      "polarity": "1",
+      "cx": "66.98326633573124",
+      "cy": "54.850027182078975",
+      "radius": "1.5",
+      "angle_deg": "7.595249202025571",
+      "x1": "65.71945254420729",
+      "y1": "54.68150507565422",
+      "x2": "68.2470801272552",
+      "y2": "55.01854928850373",
+      "wide_a": "2.6010815058356016",
+      "wide_b": "1.5",
+      "background_seed": "202612161022",
+      "input_reference_cnr": "1.7",
+      "gen_noise_sigma": "0.014122017311233505",
+      "pre_psf_pore_amplitude_DN": "6.121894504419724",
+      "pre_psf_wide_mass_DN": "62.31329897788383",
+      "pre_psf_pair_mass_DN": "62.31329897788384",
+      "pair_expected_peak_DN": "4.670702115710497",
+      "wide_expected_peak_DN": "5.5118183435686445",
+      "reused_pair": "0",
+      "specific_clue": "0",
+      "pair_wide_same_pixels": "0",
+      "raw_dip_z": "0.35521705161490547"
+    },
+    {
+      "group_id": "N60CF_G023",
+      "block_id": "N60CF_G023_pair110",
+      "ratio": "0.85",
+      "psf": "1.0",
+      "pair_id": "N60CF_G023_pair110_R085_B10_pair",
+      "wide_id": "N60CF_G023_pair110_R085_B10_wide",
+      "blank_id": "N60CF_G023_blank",
+      "polarity": "1",
+      "cx": "66.98326633573124",
+      "cy": "54.850027182078975",
+      "radius": "1.5",
+      "angle_deg": "7.595249202025571",
+      "x1": "65.71945254420729",
+      "y1": "54.68150507565422",
+      "x2": "68.2470801272552",
+      "y2": "55.01854928850373",
+      "wide_a": "2.6010815058356016",
+      "wide_b": "1.5",
+      "background_seed": "202612161022",
+      "input_reference_cnr": "1.7",
+      "gen_noise_sigma": "0.014122017311233505",
+      "pre_psf_pore_amplitude_DN": "6.121894504419724",
+      "pre_psf_wide_mass_DN": "62.31329897788383",
+      "pre_psf_pair_mass_DN": "62.31329897788384",
+      "pair_expected_peak_DN": "3.476642226357944",
+      "wide_expected_peak_DN": "3.9537221755500376",
+      "reused_pair": "0",
+      "specific_clue": "0",
+      "pair_wide_same_pixels": "0",
+      "raw_dip_z": "0.1707707761982078"
+    },
+    {
+      "group_id": "N60CF_G023",
+      "block_id": "N60CF_G023_pair110",
+      "ratio": "0.85",
+      "psf": "1.6",
+      "pair_id": "N60CF_G023_pair110_R085_B16_pair",
+      "wide_id": "N60CF_G023_pair110_R085_B16_wide",
+      "blank_id": "N60CF_G023_blank",
+      "polarity": "1",
+      "cx": "66.98326633573124",
+      "cy": "54.850027182078975",
+      "radius": "1.5",
+      "angle_deg": "7.595249202025571",
+      "x1": "65.71945254420729",
+      "y1": "54.68150507565422",
+      "x2": "68.2470801272552",
+      "y2": "55.01854928850373",
+      "wide_a": "2.6010815058356016",
+      "wide_b": "1.5",
+      "background_seed": "202612161022",
+      "input_reference_cnr": "1.7",
+      "gen_noise_sigma": "0.014122017311233505",
+      "pre_psf_pore_amplitude_DN": "6.121894504419724",
+      "pre_psf_wide_mass_DN": "62.31329897788383",
+      "pre_psf_pair_mass_DN": "62.31329897788384",
+      "pair_expected_peak_DN": "2.3048139117920403",
+      "wide_expected_peak_DN": "2.409273867508436",
+      "reused_pair": "0",
+      "specific_clue": "0",
+      "pair_wide_same_pixels": "0",
+      "raw_dip_z": "0.17489163310459294"
+    },
+    {
+      "group_id": "N60CF_G023",
+      "block_id": "N60CF_G023_pair110",
+      "ratio": "1.1",
+      "psf": "0.6",
+      "pair_id": "N60CF_G023_pair110_R110_B06_pair",
+      "wide_id": "N60CF_G023_pair110_R110_B06_wide",
+      "blank_id": "N60CF_G023_blank",
+      "polarity": "1",
+      "cx": "66.98326633573124",
+      "cy": "54.850027182078975",
+      "radius": "1.5",
+      "angle_deg": "7.595249202025571",
+      "x1": "65.34774260552376",
+      "y1": "54.631939750235176",
+      "x2": "68.61879006593873",
+      "y2": "55.06811461392277",
+      "wide_a": "3.1324910215354174",
+      "wide_b": "1.5",
+      "background_seed": "202612161022",
+      "input_reference_cnr": "1.7",
+      "gen_noise_sigma": "0.014122017311233505",
+      "pre_psf_pore_amplitude_DN": "6.121894504419724",
+      "pre_psf_wide_mass_DN": "62.31328848352974",
+      "pre_psf_pair_mass_DN": "62.31328848352973",
+      "pair_expected_peak_DN": "4.076617961322905",
+      "wide_expected_peak_DN": "4.666795211506247",
+      "reused_pair": "0",
+      "specific_clue": "1",
+      "pair_wide_same_pixels": "0",
+      "raw_dip_z": "1.1858098593628328"
+    },
+    {
+      "group_id": "N60CF_G023",
+      "block_id": "N60CF_G023_pair110",
+      "ratio": "1.1",
+      "psf": "1.0",
+      "pair_id": "N60CF_G023_pair110_R110_B10_pair",
+      "wide_id": "N60CF_G023_pair110_R110_B10_wide",
+      "blank_id": "N60CF_G023_blank",
+      "polarity": "1",
+      "cx": "66.98326633573124",
+      "cy": "54.850027182078975",
+      "radius": "1.5",
+      "angle_deg": "7.595249202025571",
+      "x1": "65.34774260552376",
+      "y1": "54.631939750235176",
+      "x2": "68.61879006593873",
+      "y2": "55.06811461392277",
+      "wide_a": "3.1324910215354174",
+      "wide_b": "1.5",
+      "background_seed": "202612161022",
+      "input_reference_cnr": "1.7",
+      "gen_noise_sigma": "0.014122017311233505",
+      "pre_psf_pore_amplitude_DN": "6.121894504419724",
+      "pre_psf_wide_mass_DN": "62.31328848352974",
+      "pre_psf_pair_mass_DN": "62.31328848352973",
+      "pair_expected_peak_DN": "2.8397551198077062",
+      "wide_expected_peak_DN": "3.4423689029590974",
+      "reused_pair": "0",
+      "specific_clue": "0",
+      "pair_wide_same_pixels": "0",
+      "raw_dip_z": "0.895686506068541"
+    },
+    {
+      "group_id": "N60CF_G023",
+      "block_id": "N60CF_G023_pair110",
+      "ratio": "1.1",
+      "psf": "1.6",
+      "pair_id": "N60CF_G023_pair110",
+      "wide_id": "N60CF_G023_pair110_R110_B16_wide",
+      "blank_id": "N60CF_G023_blank",
+      "polarity": "1",
+      "cx": "66.98326633573124",
+      "cy": "54.850027182078975",
+      "radius": "1.5",
+      "angle_deg": "7.595249202025571",
+      "x1": "65.34774260552376",
+      "y1": "54.631939750235176",
+      "x2": "68.61879006593873",
+      "y2": "55.06811461392277",
+      "wide_a": "3.1324910215354174",
+      "wide_b": "1.5",
+      "background_seed": "202612161022",
+      "input_reference_cnr": "1.7",
+      "gen_noise_sigma": "0.014122017311233505",
+      "pre_psf_pore_amplitude_DN": "6.121894504419724",
+      "pre_psf_wide_mass_DN": "62.31328848352974",
+      "pre_psf_pair_mass_DN": "62.31328848352973",
+      "pair_expected_peak_DN": "1.9587600602890805",
+      "wide_expected_peak_DN": "2.181691792995824",
+      "reused_pair": "1",
+      "specific_clue": "0",
+      "pair_wide_same_pixels": "0",
+      "raw_dip_z": "0.889200306125056"
+    }
+  ],
+  "Fig9": {
+    "image_id": "SIM_G099_single_ellipse",
+    "blank_id": "SIM_G099_blank",
+    "background": "SIM_G099",
+    "radius_px": "6.324555320336759",
+    "blur_sigma_px": "1.6",
+    "cnr": "0.6857337859410428",
+    "guard_px": "26.0",
+    "background_seed": "2026112799",
+    "registered_noise_sigma": "0.016327418406700534",
+    "outside_pixels": "14262",
+    "outside_changed": "0",
+    "correlation": "1.0",
+    "outside_rms_dn": "0.0",
+    "outside_max_gradient_difference_dn": "0.0",
+    "input_outside_changed": "0",
+    "background_control_inner_px": "26.31220677694728",
+    "status": "matched"
+  },
+  "Fig10": [
+    [
+      "N60CF_G002_pair055_R110_B06_pair",
+      56,
+      72,
+      21
+    ],
+    [
+      "N60CF_G002_pair055_R110_B06_wide",
+      56,
+      72,
+      21
+    ],
+    [
+      "N60CF_G006_pair110_R085_B16_wide",
+      55,
+      58,
+      24
+    ],
+    [
+      "SIM_G051_pair085",
+      62,
+      63,
+      42
+    ],
+    [
+      "SIM_G051_blank",
+      62,
+      63,
+      42
+    ]
+  ],
+  "info": {
+    "SIM_G097_A01_paste": {
+      "sha256": "4df41a1f41372d49725bc227efbafc24921b27b3863e60c3c8869ee7749dfa91",
+      "polarity": -1,
+      "source": "MLCE本机预检/local_replay_sources/Pore_RT_Checkpoint_S3/03_Current/Pore_RT_S1/work/e2_pilot/inputs/N15/augmented/images/SIM_G097_A01_paste.png",
+      "gt": [
+        [
+          42.867357003395995,
+          53.65363952056798,
+          5.0
+        ]
+      ]
+    },
+    "SIM_G097_A00_paste": {
+      "sha256": "a0293d315d3e2082d82e20811d27eea31e46a838016f561c5491352a4aa4bc8f",
+      "polarity": -1,
+      "source": "MLCE本机预检/local_replay_sources/Pore_RT_Checkpoint_S3/03_Current/Pore_RT_S1/work/e2_pilot/inputs/N15/augmented/images/SIM_G097_A00_paste.png",
+      "gt": []
+    },
+    "SIM_G097_A01_physics": {
+      "sha256": "2c8c51831e83e57b4cf2914d228e39848e491b3d4ced119c8a1182e4ee6ba8d2",
+      "polarity": -1,
+      "source": "MLCE本机预检/local_replay_sources/Pore_RT_Checkpoint_S3/03_Current/Pore_RT_S1/work/e2_pilot/inputs/N15/augmented/images/SIM_G097_A01_physics.png",
+      "gt": [
+        [
+          42.867357003395995,
+          53.65363952056798,
+          5.0
+        ]
+      ]
+    },
+    "SIM_G097_A00_physics": {
+      "sha256": "a0293d315d3e2082d82e20811d27eea31e46a838016f561c5491352a4aa4bc8f",
+      "polarity": -1,
+      "source": "MLCE本机预检/local_replay_sources/Pore_RT_Checkpoint_S3/03_Current/Pore_RT_S1/work/e2_pilot/inputs/N15/augmented/images/SIM_G097_A00_physics.png",
+      "gt": []
+    },
+    "SIM_G097_A10_paste": {
+      "sha256": "2a739790e418e95a9c2d6b75a246408d9ce48be81bd3f2d1fb040665ddb8d204",
+      "polarity": -1,
+      "source": "MLCE本机预检/local_replay_sources/Pore_RT_Checkpoint_S3/03_Current/Pore_RT_S1/work/e2_pilot/inputs/N15/augmented/images/SIM_G097_A10_paste.png",
+      "gt": [
+        [
+          52.31563240654516,
+          39.23844778460833,
+          5.0
+        ],
+        [
+          54.883735375903754,
+          54.524220487967874,
+          5.0
+        ]
+      ]
+    },
+    "SIM_G097_A10_physics": {
+      "sha256": "03bde147e1044d910b282f4fdbc1d79cd0b5fb26a28ea11e10f75f8d377a5391",
+      "polarity": -1,
+      "source": "MLCE本机预检/local_replay_sources/Pore_RT_Checkpoint_S3/03_Current/Pore_RT_S1/work/e2_pilot/inputs/N15/augmented/images/SIM_G097_A10_physics.png",
+      "gt": [
+        [
+          52.31563240654516,
+          39.23844778460833,
+          5.0
+        ],
+        [
+          54.883735375903754,
+          54.524220487967874,
+          5.0
+        ]
+      ]
+    },
+    "SIM_G055_A07_paste": {
+      "sha256": "cbe4ed7e27464cd539da0eb3c536d0a2c2cf3fc69916c2423718cf0acdc133aa",
+      "polarity": -1,
+      "source": "MLCE本机预检/local_replay_sources/Pore_RT_Checkpoint_S3/03_Current/Pore_RT_S1/work/e2_pilot/inputs/N15/augmented/images/SIM_G055_A07_paste.png",
+      "gt": [
+        [
+          45.36388312560706,
+          49.48017179603459,
+          5.0
+        ],
+        [
+          45.16315391377408,
+          55.38987287628938,
+          5.0
+        ],
+        [
+          40.03196215965533,
+          48.43175858832638,
+          5.0
+        ],
+        [
+          45.43174244071099,
+          43.40307374811931,
+          5.0
+        ],
+        [
+          50.61836487157065,
+          51.054588543845774,
+          5.0
+        ]
+      ]
+    },
+    "SIM_G055_A00_paste": {
+      "sha256": "0a7d39168f36fb931172b6ded9f816ffa8921cc2c6b2e0aeaa9b998fd16222f6",
+      "polarity": -1,
+      "source": "MLCE本机预检/local_replay_sources/Pore_RT_Checkpoint_S3/03_Current/Pore_RT_S1/work/e2_pilot/inputs/N15/augmented/images/SIM_G055_A00_paste.png",
+      "gt": []
+    },
+    "SIM_G055_A07_physics": {
+      "sha256": "093d6e86bede4bed28ca64f8116e83a731414890bd89cbb00fa6815ad6787ce5",
+      "polarity": -1,
+      "source": "MLCE本机预检/local_replay_sources/Pore_RT_Checkpoint_S3/03_Current/Pore_RT_S1/work/e2_pilot/inputs/N15/augmented/images/SIM_G055_A07_physics.png",
+      "gt": [
+        [
+          45.36388312560706,
+          49.48017179603459,
+          5.0
+        ],
+        [
+          45.16315391377408,
+          55.38987287628938,
+          5.0
+        ],
+        [
+          40.03196215965533,
+          48.43175858832638,
+          5.0
+        ],
+        [
+          45.43174244071099,
+          43.40307374811931,
+          5.0
+        ],
+        [
+          50.61836487157065,
+          51.054588543845774,
+          5.0
+        ]
+      ]
+    },
+    "SIM_G055_A00_physics": {
+      "sha256": "0a7d39168f36fb931172b6ded9f816ffa8921cc2c6b2e0aeaa9b998fd16222f6",
+      "polarity": -1,
+      "source": "MLCE本机预检/local_replay_sources/Pore_RT_Checkpoint_S3/03_Current/Pore_RT_S1/work/e2_pilot/inputs/N15/augmented/images/SIM_G055_A00_physics.png",
+      "gt": []
+    },
+    "N60CF_G023_pair110_R055_B06_pair": {
+      "sha256": "1a72649378c10d0d8f986304835dbf81ce54a721e470a7411162366e1db6fa0d",
+      "polarity": 1,
+      "source": "上传服务器数据/Pore_RT_NearPair_Spacing_Blur/panel/images/N60CF_G023_pair110_R055_B06_pair.png",
+      "gt": [
+        [
+          66.16550447062751,
+          54.740983466157076,
+          1.5
+        ],
+        [
+          67.80102820083498,
+          54.959070898000874,
+          1.5
+        ]
+      ]
+    },
+    "N60CF_G023_pair110_R055_B06_wide": {
+      "sha256": "af6027ea702647f92b8ddc2ac2a6ff88644514812b93c89f6149d767e3fd2b80",
+      "polarity": 1,
+      "source": "上传服务器数据/Pore_RT_NearPair_Spacing_Blur/panel/images/N60CF_G023_pair110_R055_B06_wide.png",
+      "gt": [
+        [
+          66.98326633573124,
+          54.850027182078975,
+          1.747077234059415
+        ]
+      ]
+    },
+    "N60CF_G023_pair110_R055_B10_pair": {
+      "sha256": "da4098d7bcae556a737d151261f5d18e5a2824ae2d50c7bb222fdd8bba03bdc7",
+      "polarity": 1,
+      "source": "上传服务器数据/Pore_RT_NearPair_Spacing_Blur/panel/images/N60CF_G023_pair110_R055_B10_pair.png",
+      "gt": [
+        [
+          66.16550447062751,
+          54.740983466157076,
+          1.5
+        ],
+        [
+          67.80102820083498,
+          54.959070898000874,
+          1.5
+        ]
+      ]
+    },
+    "N60CF_G023_pair110_R055_B10_wide": {
+      "sha256": "8f7a9f9de4e39f773064985ed92085aa4f6795063ee1063efe5501794290793a",
+      "polarity": 1,
+      "source": "上传服务器数据/Pore_RT_NearPair_Spacing_Blur/panel/images/N60CF_G023_pair110_R055_B10_wide.png",
+      "gt": [
+        [
+          66.98326633573124,
+          54.850027182078975,
+          1.747077234059415
+        ]
+      ]
+    },
+    "N60CF_G023_pair110_R055_B16_pair": {
+      "sha256": "d5b4723bd360755b142d610fe00a16b7c5af41a17e9e93287cd745d1314d8a9f",
+      "polarity": 1,
+      "source": "上传服务器数据/Pore_RT_NearPair_Spacing_Blur/panel/images/N60CF_G023_pair110_R055_B16_pair.png",
+      "gt": [
+        [
+          66.16550447062751,
+          54.740983466157076,
+          1.5
+        ],
+        [
+          67.80102820083498,
+          54.959070898000874,
+          1.5
+        ]
+      ]
+    },
+    "N60CF_G023_pair110_R055_B16_wide": {
+      "sha256": "d5b4723bd360755b142d610fe00a16b7c5af41a17e9e93287cd745d1314d8a9f",
+      "polarity": 1,
+      "source": "上传服务器数据/Pore_RT_NearPair_Spacing_Blur/panel/images/N60CF_G023_pair110_R055_B16_wide.png",
+      "gt": [
+        [
+          66.98326633573124,
+          54.850027182078975,
+          1.747077234059415
+        ]
+      ]
+    },
+    "N60CF_G023_pair110_R085_B06_pair": {
+      "sha256": "d96439e266dc42f07345233f3f5565e833d55f3c2f5ea01511238b29e9037eca",
+      "polarity": 1,
+      "source": "上传服务器数据/Pore_RT_NearPair_Spacing_Blur/panel/images/N60CF_G023_pair110_R085_B06_pair.png",
+      "gt": [
+        [
+          65.71945254420729,
+          54.68150507565422,
+          1.5
+        ],
+        [
+          68.2470801272552,
+          55.01854928850373,
+          1.5
+        ]
+      ]
+    },
+    "N60CF_G023_pair110_R085_B06_wide": {
+      "sha256": "29dbabf848aaef408a29ae4d42af7f88c3998c0491b69ff7be82f618217f4bad",
+      "polarity": 1,
+      "source": "上传服务器数据/Pore_RT_NearPair_Spacing_Blur/panel/images/N60CF_G023_pair110_R085_B06_wide.png",
+      "gt": [
+        [
+          66.98326633573124,
+          54.850027182078975,
+          1.9752524544354837
+        ]
+      ]
+    },
+    "N60CF_G023_pair110_R085_B10_pair": {
+      "sha256": "1041ffea05010dee185b0c9be0eca398c4b9325bd9fcdde924273fe8148214eb",
+      "polarity": 1,
+      "source": "上传服务器数据/Pore_RT_NearPair_Spacing_Blur/panel/images/N60CF_G023_pair110_R085_B10_pair.png",
+      "gt": [
+        [
+          65.71945254420729,
+          54.68150507565422,
+          1.5
+        ],
+        [
+          68.2470801272552,
+          55.01854928850373,
+          1.5
+        ]
+      ]
+    },
+    "N60CF_G023_pair110_R085_B10_wide": {
+      "sha256": "8bcdc615fcc1df309413dee479d5c2302a8c9da7d5f20f3af26984af7e716211",
+      "polarity": 1,
+      "source": "上传服务器数据/Pore_RT_NearPair_Spacing_Blur/panel/images/N60CF_G023_pair110_R085_B10_wide.png",
+      "gt": [
+        [
+          66.98326633573124,
+          54.850027182078975,
+          1.9752524544354837
+        ]
+      ]
+    },
+    "N60CF_G023_pair110_R085_B16_pair": {
+      "sha256": "0f0869c6b5d96018c79490ed2f287957e9608c9190e5c5c77f22fd4d6cf3f9ce",
+      "polarity": 1,
+      "source": "上传服务器数据/Pore_RT_NearPair_Spacing_Blur/panel/images/N60CF_G023_pair110_R085_B16_pair.png",
+      "gt": [
+        [
+          65.71945254420729,
+          54.68150507565422,
+          1.5
+        ],
+        [
+          68.2470801272552,
+          55.01854928850373,
+          1.5
+        ]
+      ]
+    },
+    "N60CF_G023_pair110_R085_B16_wide": {
+      "sha256": "ac404499cc200c5f586f1cc8c07e1da1af12a005dc83584ddaf5a491393ff468",
+      "polarity": 1,
+      "source": "上传服务器数据/Pore_RT_NearPair_Spacing_Blur/panel/images/N60CF_G023_pair110_R085_B16_wide.png",
+      "gt": [
+        [
+          66.98326633573124,
+          54.850027182078975,
+          1.9752524544354837
+        ]
+      ]
+    },
+    "N60CF_G023_pair110_R110_B06_pair": {
+      "sha256": "3a8712f9041def4e8b73f786d2faf49ae5bef6b618f2ac3ddc5ef0b49b832edf",
+      "polarity": 1,
+      "source": "上传服务器数据/Pore_RT_NearPair_Spacing_Blur/panel/images/N60CF_G023_pair110_R110_B06_pair.png",
+      "gt": [
+        [
+          65.34774260552376,
+          54.631939750235176,
+          1.5
+        ],
+        [
+          68.61879006593873,
+          55.06811461392277,
+          1.5
+        ]
+      ]
+    },
+    "N60CF_G023_pair110_R110_B06_wide": {
+      "sha256": "56520847b74cd653165b25cb9462d20342babc84bd49d0e2da3cfedcab491ef5",
+      "polarity": 1,
+      "source": "上传服务器数据/Pore_RT_NearPair_Spacing_Blur/panel/images/N60CF_G023_pair110_R110_B06_wide.png",
+      "gt": [
+        [
+          66.98326633573124,
+          54.850027182078975,
+          2.1676569221865174
+        ]
+      ]
+    },
+    "N60CF_G023_pair110_R110_B10_pair": {
+      "sha256": "5f8927a6780cb2f4205ca625cd79d0830d683cc16301b7d3bfbfbec97f7a7235",
+      "polarity": 1,
+      "source": "上传服务器数据/Pore_RT_NearPair_Spacing_Blur/panel/images/N60CF_G023_pair110_R110_B10_pair.png",
+      "gt": [
+        [
+          65.34774260552376,
+          54.631939750235176,
+          1.5
+        ],
+        [
+          68.61879006593873,
+          55.06811461392277,
+          1.5
+        ]
+      ]
+    },
+    "N60CF_G023_pair110_R110_B10_wide": {
+      "sha256": "599b7711eeb43cd1cfd083b846be77e5d50997af6d816d39a866b3e90f61e2f4",
+      "polarity": 1,
+      "source": "上传服务器数据/Pore_RT_NearPair_Spacing_Blur/panel/images/N60CF_G023_pair110_R110_B10_wide.png",
+      "gt": [
+        [
+          66.98326633573124,
+          54.850027182078975,
+          2.1676569221865174
+        ]
+      ]
+    },
+    "N60CF_G023_pair110": {
+      "sha256": "934d3401bad20110c5ed394e633ee07ee0aff7388d7c8e520593c21d57990af2",
+      "polarity": 1,
+      "source": "上传服务器数据/Pore_RT_NearPair_Spacing_Blur/panel/images/N60CF_G023_pair110.png",
+      "gt": [
+        [
+          65.34774260552376,
+          54.631939750235176,
+          1.5
+        ],
+        [
+          68.61879006593873,
+          55.06811461392277,
+          1.5
+        ]
+      ]
+    },
+    "N60CF_G023_pair110_R110_B16_wide": {
+      "sha256": "9b8423c524529211db218bad8156ec0ce62f9d136cdcb9041f2ae978df8f2203",
+      "polarity": 1,
+      "source": "上传服务器数据/Pore_RT_NearPair_Spacing_Blur/panel/images/N60CF_G023_pair110_R110_B16_wide.png",
+      "gt": [
+        [
+          66.98326633573124,
+          54.850027182078975,
+          2.1676569221865174
+        ]
+      ]
+    },
+    "N60CF_G023_blank": {
+      "sha256": "c1a23f613560f8f451a2f1eda7348a9a440862575258f592815f408be7887c0a",
+      "polarity": 1,
+      "source": "上传服务器数据/Pore_RT_NearPair_Spacing_Blur/panel/images/N60CF_G023_blank.png",
+      "gt": []
+    },
+    "SIM_G099_single_ellipse": {
+      "sha256": "6f048bae6408256b3c480679926f577e34c132866195f43cfd1578b1900ab5df",
+      "polarity": -1,
+      "source": "MLCE本机预检/local_replay_sources/Pore_RT_Checkpoint_S3/03_Current/Pore_RT_S1/work/e2_pilot/inputs/N15/original/images/SIM_G099_single_ellipse.png",
+      "gt": [
+        [
+          65.52033050253092,
+          70.64710128362742,
+          6.324555320336759
+        ]
+      ]
+    },
+    "SIM_G099_blank": {
+      "sha256": "aada122f054e29738e44ea872427ff60aaf9a0efacaf31b5f0b69e83eb459f42",
+      "polarity": -1,
+      "source": "MLCE本机预检/local_replay_sources/Pore_RT_Checkpoint_S3/03_Current/Pore_RT_S1/work/e2_pilot/inputs/N15/original/images/SIM_G099_blank.png",
+      "gt": []
+    },
+    "N60CF_G002_pair055_R110_B06_pair": {
+      "sha256": "a25683c80076733dfabc20c947ed03385f9f252de9a0364424cf6dcc39bfc129",
+      "polarity": -1,
+      "source": "上传服务器数据/Pore_RT_NearPair_Spacing_Blur/panel/images/N60CF_G002_pair055_R110_B06_pair.png",
+      "gt": [
+        [
+          53.54089142570363,
+          69.74443742716845,
+          3.0
+        ],
+        [
+          58.97460896566184,
+          73.49073075470575,
+          3.0
+        ]
+      ]
+    },
+    "N60CF_G002_pair055_R110_B06_wide": {
+      "sha256": "6326a399b8d10f93460d6076afc001bd196c0537754238b18de6251df3dbc966",
+      "polarity": -1,
+      "source": "上传服务器数据/Pore_RT_NearPair_Spacing_Blur/panel/images/N60CF_G002_pair055_R110_B06_wide.png",
+      "gt": [
+        [
+          56.25775019568273,
+          71.6175840909371,
+          4.335313844373035
+        ]
+      ]
+    },
+    "N60CF_G006_pair110_R085_B16_wide": {
+      "sha256": "ee355560f8314544bebefaa8fb71f1dfc3bf87b8ad4b5266064987a8cd85e26f",
+      "polarity": -1,
+      "source": "上传服务器数据/Pore_RT_NearPair_Spacing_Blur/panel/images/N60CF_G006_pair110_R085_B16_wide.png",
+      "gt": [
+        [
+          54.78497962748121,
+          57.98149765936179,
+          3.9505049088709674
+        ]
+      ]
+    },
+    "SIM_G051_pair085": {
+      "sha256": "05814b0c13d3bfaea34a23d2e1a81d0b3d389dfcb1c340c901344d126adcb196",
+      "polarity": -1,
+      "source": "MLCE本机预检/local_replay_sources/Pore_RT_Checkpoint_S3/03_Current/Pore_RT_S1/work/e2_pilot/inputs/N15/original/images/SIM_G051_pair085.png",
+      "gt": [
+        [
+          74.41971623342829,
+          68.59966264167566,
+          3.0
+        ],
+        [
+          70.71473538338427,
+          72.10439043435899,
+          3.0
+        ]
+      ]
+    },
+    "SIM_G051_blank": {
+      "sha256": "bf1e6044121d5226b44e190b7e1341766b4a24c214206f395a144fb7533bd94f",
+      "polarity": -1,
+      "source": "MLCE本机预检/local_replay_sources/Pore_RT_Checkpoint_S3/03_Current/Pore_RT_S1/work/e2_pilot/inputs/N15/original/images/SIM_G051_blank.png",
+      "gt": []
+    }
+  },
+  "predictions": {
+    "SIM_G099_single_ellipse": {
+      "B": {
+        "display": [],
+        "threshold": 0.670515239238739
+      },
+      "C": {
+        "display": [
+          {
+            "score": 0.7294924855232239,
+            "bbox_edges": [
+              60.89707565307617,
+              68.419189453125,
+              68.08206939697266,
+              75.0791015625
+            ],
+            "rank": 1
+          }
+        ],
+        "threshold": 0.5849418044090271
+      },
+      "E1": {
+        "display": [
+          {
+            "score": 0.8023540377616882,
+            "bbox_edges": [
+              60.4525260925293,
+              68.40322875976562,
+              67.08960723876953,
+              75.08404541015625
+            ],
+            "rank": 1
+          }
+        ],
+        "threshold": 0.6823688745498657
+      },
+      "F": {
+        "display": [],
+        "threshold": 0.6772161722183228
+      }
+    },
+    "N60CF_G002_pair055_R110_B06_pair": {
+      "B": {
+        "display": [
+          {
+            "score": 0.9431559443473816,
+            "bbox_edges": [
+              50.031036376953125,
+              66.23735046386719,
+              58.38377380371094,
+              74.71974182128906
+            ],
+            "rank": 1
+          }
+        ],
+        "threshold": 0.670515239238739
+      },
+      "C": {
+        "display": [
+          {
+            "score": 0.946605920791626,
+            "bbox_edges": [
+              55.78305435180664,
+              70.17256164550781,
+              62.64017105102539,
+              77.58164978027344
+            ],
+            "rank": 1
+          },
+          {
+            "score": 0.9421248435974121,
+            "bbox_edges": [
+              50.44334030151367,
+              66.48333740234375,
+              57.6105842590332,
+              73.97128295898438
+            ],
+            "rank": 2
+          }
+        ],
+        "threshold": 0.5849418044090271
+      },
+      "E1": {
+        "display": [
+          {
+            "score": 0.8278261423110962,
+            "bbox_edges": [
+              49.64909362792969,
+              66.22651672363281,
+              58.33770751953125,
+              75.22993469238281
+            ],
+            "rank": 1
+          },
+          {
+            "score": 0.7202605605125427,
+            "bbox_edges": [
+              53.69172668457031,
+              68.9463119506836,
+              62.430267333984375,
+              78.1095962524414
+            ],
+            "rank": 2
+          }
+        ],
+        "threshold": 0.6823688745498657
+      },
+      "F": {
+        "display": [
+          {
+            "score": 0.9373980164527893,
+            "bbox_edges": [
+              56.195526123046875,
+              70.43648529052734,
+              62.128082275390625,
+              77.10672760009766
+            ],
+            "rank": 1
+          },
+          {
+            "score": 0.9361082911491394,
+            "bbox_edges": [
+              50.803165435791016,
+              66.58700561523438,
+              57.09347915649414,
+              73.2271728515625
+            ],
+            "rank": 2
+          }
+        ],
+        "threshold": 0.6772161722183228
+      }
+    },
+    "N60CF_G002_pair055_R110_B06_wide": {
+      "B": {
+        "display": [
+          {
+            "score": 0.9594842791557312,
+            "bbox_edges": [
+              49.86857604980469,
+              66.82070922851562,
+              61.01856994628906,
+              76.69198608398438
+            ],
+            "rank": 1
+          }
+        ],
+        "threshold": 0.670515239238739
+      },
+      "C": {
+        "display": [
+          {
+            "score": 0.9120320081710815,
+            "bbox_edges": [
+              50.31243896484375,
+              66.57797241210938,
+              59.58573913574219,
+              75.448974609375
+            ],
+            "rank": 1
+          },
+          {
+            "score": 0.8412752747535706,
+            "bbox_edges": [
+              53.2750129699707,
+              67.85710144042969,
+              62.12356948852539,
+              77.38175964355469
+            ],
+            "rank": 2
+          },
+          {
+            "score": 0.646278977394104,
+            "bbox_edges": [
+              53.96208190917969,
+              69.68801879882812,
+              62.32177734375,
+              77.75894165039062
+            ],
+            "rank": 3
+          }
+        ],
+        "threshold": 0.5849418044090271
+      },
+      "E1": {
+        "display": [
+          {
+            "score": 0.8830551505088806,
+            "bbox_edges": [
+              49.8184928894043,
+              66.03340911865234,
+              60.68632888793945,
+              76.14215850830078
+            ],
+            "rank": 1
+          }
+        ],
+        "threshold": 0.6823688745498657
+      },
+      "F": {
+        "display": [
+          {
+            "score": 0.919963002204895,
+            "bbox_edges": [
+              54.6857795715332,
+              69.62227630615234,
+              62.07712936401367,
+              77.0335922241211
+            ],
+            "rank": 1
+          },
+          {
+            "score": 0.9130077362060547,
+            "bbox_edges": [
+              55.28953552246094,
+              69.76268005371094,
+              62.60076904296875,
+              77.03392028808594
+            ],
+            "rank": 2
+          },
+          {
+            "score": 0.8805534839630127,
+            "bbox_edges": [
+              50.4088134765625,
+              66.91532897949219,
+              57.835479736328125,
+              74.29908752441406
+            ],
+            "rank": 3
+          }
+        ],
+        "threshold": 0.6772161722183228
+      }
+    },
+    "N60CF_G006_pair110_R085_B16_wide": {
+      "B": {
+        "display": [
+          {
+            "score": 0.8150107860565186,
+            "bbox_edges": [
+              48.32426452636719,
+              52.668697357177734,
+              57.9652099609375,
+              62.29304885864258
+            ],
+            "rank": 1
+          }
+        ],
+        "threshold": 0.670515239238739
+      },
+      "C": {
+        "display": [
+          {
+            "score": 0.8597814440727234,
+            "bbox_edges": [
+              49.43369674682617,
+              52.3242301940918,
+              58.76462936401367,
+              60.8810920715332
+            ],
+            "rank": 1
+          },
+          {
+            "score": 0.7705733776092529,
+            "bbox_edges": [
+              51.192352294921875,
+              56.45841979980469,
+              58.232177734375,
+              63.312042236328125
+            ],
+            "rank": 2
+          }
+        ],
+        "threshold": 0.5849418044090271
+      },
+      "E1": {
+        "display": [
+          {
+            "score": 0.9146007299423218,
+            "bbox_edges": [
+              49.11555099487305,
+              56.043243408203125,
+              57.58012008666992,
+              63.4693603515625
+            ],
+            "rank": 1
+          },
+          {
+            "score": 0.8976323008537292,
+            "bbox_edges": [
+              48.32505798339844,
+              52.72197341918945,
+              58.0518798828125,
+              61.22153854370117
+            ],
+            "rank": 2
+          }
+        ],
+        "threshold": 0.6823688745498657
+      },
+      "F": {
+        "display": [
+          {
+            "score": 0.8923746347427368,
+            "bbox_edges": [
+              49.18385314941406,
+              56.47800827026367,
+              57.45855712890625,
+              64.25011444091797
+            ],
+            "rank": 1
+          },
+          {
+            "score": 0.8612968921661377,
+            "bbox_edges": [
+              48.66961669921875,
+              52.65483093261719,
+              57.885467529296875,
+              61.80400466918945
+            ],
+            "rank": 2
+          }
+        ],
+        "threshold": 0.6772161722183228
+      }
+    },
+    "SIM_G051_pair085": {
+      "B": {
+        "display": [],
+        "threshold": 0.670515239238739
+      },
+      "C": {
+        "display": [],
+        "threshold": 0.5849418044090271
+      },
+      "F": {
+        "display": [
+          {
+            "score": 0.8209028840065002,
+            "bbox_edges": [
+              46.91154861450195,
+              50.71098327636719,
+              52.35081100463867,
+              56.8125
+            ],
+            "rank": 1
+          },
+          {
+            "score": 0.7614489793777466,
+            "bbox_edges": [
+              67.60206604003906,
+              68.57659912109375,
+              72.17005920410156,
+              72.92947387695312
+            ],
+            "rank": 2
+          }
+        ],
+        "threshold": 0.6772161722183228
+      },
+      "N60B": {
+        "display": [
+          {
+            "score": 0.6268171072006226,
+            "bbox_edges": [
+              65.14092254638672,
+              67.77040100097656,
+              72.0058364868164,
+              74.55584716796875
+            ],
+            "rank": 1
+          },
+          {
+            "score": 0.5809627771377563,
+            "bbox_edges": [
+              45.9231071472168,
+              50.52061462402344,
+              53.14753341674805,
+              57.79328536987305
+            ],
+            "rank": 2
+          },
+          {
+            "score": 0.41976848244667053,
+            "bbox_edges": [
+              70.65556335449219,
+              61.8601188659668,
+              77.57460021972656,
+              69.50366973876953
+            ],
+            "rank": 3
+          }
+        ],
+        "threshold": 0.4196428954601288
+      }
+    },
+    "SIM_G051_blank": {
+      "B": {
+        "display": [],
+        "threshold": 0.670515239238739
+      },
+      "C": {
+        "display": [],
+        "threshold": 0.5849418044090271
+      },
+      "F": {
+        "display": [
+          {
+            "score": 0.8132683038711548,
+            "bbox_edges": [
+              46.92732620239258,
+              50.63755798339844,
+              52.566410064697266,
+              57.00157165527344
+            ],
+            "rank": 1
+          }
+        ],
+        "threshold": 0.6772161722183228
+      },
+      "N60B": {
+        "display": [
+          {
+            "score": 0.5797201991081238,
+            "bbox_edges": [
+              46.2666130065918,
+              51.25199508666992,
+              51.98662185668945,
+              56.98732376098633
+            ],
+            "rank": 1
+          }
+        ],
+        "threshold": 0.4196428954601288
+      }
+    }
+  },
+  "calls": {
+    "B": {
+      "image_id": "SIM_G099_single_ellipse",
+      "blank_id": "SIM_G099_blank",
+      "background": "SIM_G099",
+      "arm": "B",
+      "seed": "142",
+      "positive_rank": "1",
+      "positive_score": "0.649748682975769",
+      "positive_distance_r": "0.2939001326180007",
+      "positive_localized": "0",
+      "positive_all_thresholded": "0",
+      "blank_rank": "34",
+      "blank_score": "0.09556432068347931",
+      "blank_distance_r": "0.7446994525020146",
+      "blank_localized": "0",
+      "blank_all_thresholded": "0",
+      "top1_xyxy": [
+        61.54164123535156,
+        69.2020492553711,
+        67.58741760253906,
+        75.40363311767578
+      ],
+      "top1_edges": [
+        61.04164123535156,
+        68.7020492553711,
+        67.08741760253906,
+        74.90363311767578
+      ]
+    },
+    "C": {
+      "image_id": "SIM_G099_single_ellipse",
+      "blank_id": "SIM_G099_blank",
+      "background": "SIM_G099",
+      "arm": "C",
+      "seed": "142",
+      "positive_rank": "1",
+      "positive_score": "0.7294924855232239",
+      "positive_distance_r": "0.2385876924871128",
+      "positive_localized": "1",
+      "positive_all_thresholded": "1",
+      "blank_rank": "",
+      "blank_score": "",
+      "blank_distance_r": "",
+      "blank_localized": "0",
+      "blank_all_thresholded": "0",
+      "top1_xyxy": [
+        61.39707565307617,
+        68.919189453125,
+        68.58206939697266,
+        75.5791015625
+      ],
+      "top1_edges": [
+        60.89707565307617,
+        68.419189453125,
+        68.08206939697266,
+        75.0791015625
+      ]
+    },
+    "E1": {
+      "image_id": "SIM_G099_single_ellipse",
+      "blank_id": "SIM_G099_blank",
+      "background": "SIM_G099",
+      "arm": "E1",
+      "seed": "142",
+      "positive_rank": "1",
+      "positive_score": "0.8023540377616882",
+      "positive_distance_r": "0.32643202717516706",
+      "positive_localized": "1",
+      "positive_all_thresholded": "1",
+      "blank_rank": "51",
+      "blank_score": "0.05448313057422638",
+      "blank_distance_r": "0.9952760559982327",
+      "blank_localized": "0",
+      "blank_all_thresholded": "0",
+      "top1_xyxy": [
+        60.9525260925293,
+        68.90322875976562,
+        67.58960723876953,
+        75.58404541015625
+      ],
+      "top1_edges": [
+        60.4525260925293,
+        68.40322875976562,
+        67.08960723876953,
+        75.08404541015625
+      ]
+    },
+    "F": {
+      "image_id": "SIM_G099_single_ellipse",
+      "blank_id": "SIM_G099_blank",
+      "background": "SIM_G099",
+      "arm": "F",
+      "seed": "142",
+      "positive_rank": "1",
+      "positive_score": "0.6424263715744019",
+      "positive_distance_r": "0.09220657487883387",
+      "positive_localized": "0",
+      "positive_all_thresholded": "0",
+      "blank_rank": "118",
+      "blank_score": "0.025059208273887634",
+      "blank_distance_r": "0.5447047105168249",
+      "blank_localized": "0",
+      "blank_all_thresholded": "0",
+      "top1_xyxy": [
+        62.78596878051758,
+        68.771240234375,
+        68.2612533569336,
+        74.134033203125
+      ],
+      "top1_edges": [
+        62.28596878051758,
+        68.271240234375,
+        67.7612533569336,
+        73.634033203125
+      ]
+    }
+  },
+  "npz_sha256": "e03669e58adba2caaf43a994e89217d8cb86af846e0f930952d5b31448b665fc"
+}

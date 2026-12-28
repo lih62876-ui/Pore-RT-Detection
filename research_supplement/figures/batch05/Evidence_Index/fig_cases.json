@@ -1,0 +1,26 @@
+{
+  "Fig2": {
+    "zh": "同一模拟背景与孔布局下的普通移植和物理投影。（a）B 变换供体模板并匹配峰值。（b）C 对椭球弦长积分后施加模糊。每格左侧为 39×39 像素增补裁图，右侧为与空白的极性校正差值。（c）沿虚线取样的灰度剖面。白色标尺为 5 像素。",
+    "en": "Ordinary transfer and physical projection for matched backgrounds and pore layouts. (a) Reshaped, peak-matched donor templates. (b) Blurred ellipsoidal chord integrals. Each cell shows a 39 × 39 pixel crop and its polarity-corrected difference from the blank. (c) Profiles along the dashed lines. Scale bars, 5 pixels.",
+    "source": "S3, e2_pilot/inputs/N15/augmented, donor_provenance.json, e2_input_audit.json. SIM_G097_A01, SIM_G097_A10, SIM_G055_A07. Plotting_Scripts/case_data/Fig2_profiles.csv.",
+    "script": "Plotting_Scripts/plot_cases.py"
+  },
+  "Fig4": {
+    "zh": "固定锚点的双孔与宽单孔对照。（a）每格并列两个 13×13 像素窗口，左为真双孔，右为配对宽单孔。孔径 D 为 3 像素，σ 以原图像素计。（b）沿两孔中心连线的灰度剖面。蓝点标出两孔中心与中点。两处彩色边框分别对应有凹谷与像素完全相同的情形。",
+    "en": "True pair and matched wide pore at one fixed anchor. (a) Each cell shows 13 × 13 pixel windows of the pair (left) and single pore (right). D = 3 pixels, with σ in native pixels. (b) Profiles through both centres. Blue dots mark the centres and midpoint. Coloured borders identify the valley and identical-pixel cases.",
+    "source": "Pore_RT_NearPair_Spacing_Blur/panel/{images,conditions.csv,image_manifest.csv}, Pore_RT_H0_H_I384_three_seeds_return.tar.gz → B/S142/Evaluation/per_scene.csv. N60CF_G023_pair110. Plotting_Scripts/case_data/Fig4_profiles.csv.",
+    "script": "Plotting_Scripts/plot_cases.py"
+  },
+  "Fig9": {
+    "zh": "孤立弱孔与配对空白的特征差异（种子 142）。首行显示全图、40 像素局部窗、配对空白及绝对差，标尺为 5 像素。热图显示通道均方根差除以本层空白纹理尺度，数字为孔区相对环带的归一化响应。末行列出第一名候选分数与冻结阈值。实框保留，虚框被滤除。",
+    "en": "Feature differences for an isolated weak pore and its blank (seed 142). Top row, full view, 40-pixel crop, blank and absolute difference. Bars, 5 pixels. Maps show channel RMS differences scaled by blank texture. Values indicate excess over the annulus. Bottom row, top score and frozen threshold. Solid boxes were retained and dashed boxes rejected.",
+    "source": "N15_F384_MLCE_three_seeds_return.tar.gz → F/S142/Visual/{normalized_maps,layer_responses.csv,candidate_calls.csv,pair_audit.csv}, S3 original SIM_G099_single_ellipse, SIM_G099_blank. Plotting_Scripts/case_data/{feature_measurements.csv,cases.json}.",
+    "script": "Plotting_Scripts/plot_cases.py"
+  },
+  "Fig10": {
+    "zh": "配对定位与误报警例（种子 142）。（a、b）同一锚点的双孔与宽单孔，仅 E1 同时正确。（c）另一宽单孔被 C、E1 和 F 误拆。（d、e）N60-B 定位两个弱孔，配对空白上仍有误报。十字为真值中心，彩框按窗内分数排序，下方为对应分数。标尺为 5 像素。",
+    "en": "Paired detections and false alarms (seed 142). (a, b) Only E1 correctly localizes both the pair and the matched wide pore. (c) C, E1 and F split another wide pore. (d, e) N60-B localizes both weak pores but also alerts on the blank. Crosses indicate reference centres. Box colours follow the scores below each crop. Bars, 5 pixels.",
+    "source": "N15_BC_NearPair_three_seeds_return.tar.gz, N15_E1_G384_three_seeds_return.tar.gz, N15_F384_MLCE_three_seeds_return.tar.gz, N60_B384_three_seeds_return.tar.gz, Pore_RT_H0_H_I384_three_seeds_return.tar.gz, S3 and Spacing_Blur panel images. Plotting_Scripts/case_data/{candidate_scores.csv,matched_outcomes.csv,cases.json}.",
+    "script": "Plotting_Scripts/plot_cases.py"
+  }
+}

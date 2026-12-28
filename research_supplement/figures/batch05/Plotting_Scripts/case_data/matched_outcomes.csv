@@ -1,0 +1,5 @@
+﻿arm,pair_id,wide_id,pair_hits,wide_near_count,wide_correct_single,pair_correct,exact_joint
+B,N60CF_G002_pair055_R110_B06_pair,N60CF_G002_pair055_R110_B06_wide,1,1,1,0,0
+C,N60CF_G002_pair055_R110_B06_pair,N60CF_G002_pair055_R110_B06_wide,2,3,0,0,0
+E1,N60CF_G002_pair055_R110_B06_pair,N60CF_G002_pair055_R110_B06_wide,2,1,1,1,1
+F,N60CF_G002_pair055_R110_B06_pair,N60CF_G002_pair055_R110_B06_wide,2,3,0,0,0

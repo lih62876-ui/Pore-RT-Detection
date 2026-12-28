@@ -1,0 +1,68 @@
+{
+  "Fig1": {
+    "zh": "固定训练预算与两条评价路径。每个模型由开发空白图独立标定。全图 FROC 单独重选阈值，面板与回顾图沿用原阈值并共享背景。",
+    "en": "Study design. The development FROC reselects operating points. The paired panel and retrospective cohort share backgrounds and retain the thresholds calibrated on development blanks.",
+    "source": "analysis_lock.json, dataset_splits_audit.csv, table1_operating_points.csv",
+    "script": "design_figures.py"
+  },
+  "Fig3": {
+    "zh": "D-FINE-N 的推理路径及各方案的接入位置。MLCE 保持步长 4 的特征尺寸。G 的中心辅助头接原版浅层特征，H 的辨别头接增强后特征，推理时均移除。",
+    "en": "Inference path and training branches. MLCE preserves the stride-4 feature dimensions. The centre head in G and discrimination head in H are removed at inference.",
+    "source": "dfine_hgnetv2_n_coco.yml, arm_models.py, ppds.py, mlce.py, methods_registry.csv",
+    "script": "design_figures.py"
+  },
+  "Fig5": {
+    "zh": "完整开发集等误报曲线。总体 420 孔，已标弱孔 104 个。横轴为误报框总数除以 240。阶梯线为按可达预算计算的三种子均值。",
+    "en": "Development FROC for all 420 pores and 104 labelled weak pores. Each step averages three seeds at an attainable false-positive budget across 240 images.",
+    "source": "table3_curve_coordinates.csv, table3_froc_all_arms.csv",
+    "script": "statistics_figures.py"
+  },
+  "Fig6": {
+    "zh": "同种子配对效应。点为方案差的三种子均值，横线为 20,000 次背景配对重抽的 95% 区间。各面板横轴范围不同，宽孔误拆向右表示错误增加。",
+    "en": "Paired effects in percentage points with 95% intervals from 20,000 background resamples. Scales differ. Positive values for wide-pore splitting indicate more errors.",
+    "source": "table2_paired_deltas_and_interactions.csv",
+    "script": "statistics_figures.py"
+  },
+  "Fig7": {
+    "zh": "双孔完整定位与宽单孔误拆。（a）颜色表示 1,080 对中的同时正确率。（b）每一种比较均以新增完整双孔为分母。新增与既有误拆分别表示对照模型在宽孔图无误拆和已有误拆，其他包括漏检与单框偏位。",
+    "en": "Localization versus false splitting. Colour encodes PairCorrect over 1,080 matched scenes. Bars partition newly localized pairs by the wide-single outcome. Existing splits were already present in the comparator.",
+    "source": "table1_all_11_arms_frozen.csv, false_splitting_decomposition.csv",
+    "script": "statistics_figures.py"
+  },
+  "Fig8": {
+    "zh": "按间距和模糊分层的配对结局。各单元为同一批 120 个锚点的三种子平均百分比。行依次表示真双孔完整、宽单孔误拆和同时正确。",
+    "en": "Mean percentages at nine spacing and blur combinations, with the same 120 anchors per cell. Rows show complete pair localization, wide-pore splitting and PairCorrect.",
+    "source": "table4_nine_grid_and_subgroups.csv",
+    "script": "statistics_figures.py"
+  },
+  "Fig11": {
+    "zh": "增补方式与 MLCE、训练背景方案与 MLCE 的交互。数值为率差的差，括号内为 95% 背景配对区间。指标从上至下为弱孔召回、双孔完整、宽孔误拆和同时正确。",
+    "en": "Interactions of MLCE with augmentation and background diversity. Each annotation gives a difference of differences in percentage points with its paired 95% interval.",
+    "source": "table1_all_11_arms_frozen.csv, table2_paired_deltas_and_interactions.csv",
+    "script": "statistics_figures.py"
+  },
+  "Fig2": {
+    "zh": "同一模拟背景与孔布局下的普通移植和物理投影。（a）B 变换供体模板并匹配峰值。（b）C 对椭球弦长积分后施加模糊。每格左侧为 39×39 像素增补裁图，右侧为与空白的极性校正差值。（c）沿虚线取样的灰度剖面。白色标尺为 5 像素。",
+    "en": "Ordinary transfer and physical projection for matched backgrounds and pore layouts. (a) Reshaped, peak-matched donor templates. (b) Blurred ellipsoidal chord integrals. Each cell shows a 39 × 39 pixel crop and its polarity-corrected difference from the blank. (c) Profiles along the dashed lines. Scale bars, 5 pixels.",
+    "source": "S3, e2_pilot/inputs/N15/augmented, donor_provenance.json, e2_input_audit.json. SIM_G097_A01, SIM_G097_A10, SIM_G055_A07. Plotting_Scripts/case_data/Fig2_profiles.csv.",
+    "script": "Plotting_Scripts/plot_cases.py"
+  },
+  "Fig4": {
+    "zh": "固定锚点的双孔与宽单孔对照。（a）每格并列两个 13×13 像素窗口，左为真双孔，右为配对宽单孔。孔径 D 为 3 像素，σ 以原图像素计。（b）沿两孔中心连线的灰度剖面。蓝点标出两孔中心与中点。两处彩色边框分别对应有凹谷与像素完全相同的情形。",
+    "en": "True pair and matched wide pore at one fixed anchor. (a) Each cell shows 13 × 13 pixel windows of the pair (left) and single pore (right). D = 3 pixels, with σ in native pixels. (b) Profiles through both centres. Blue dots mark the centres and midpoint. Coloured borders identify the valley and identical-pixel cases.",
+    "source": "Pore_RT_NearPair_Spacing_Blur/panel/{images,conditions.csv,image_manifest.csv}, Pore_RT_H0_H_I384_three_seeds_return.tar.gz → B/S142/Evaluation/per_scene.csv. N60CF_G023_pair110. Plotting_Scripts/case_data/Fig4_profiles.csv.",
+    "script": "Plotting_Scripts/plot_cases.py"
+  },
+  "Fig9": {
+    "zh": "孤立弱孔与配对空白的特征差异（种子 142）。首行显示全图、40 像素局部窗、配对空白及绝对差，标尺为 5 像素。热图显示通道均方根差除以本层空白纹理尺度，数字为孔区相对环带的归一化响应。末行列出第一名候选分数与冻结阈值。实框保留，虚框被滤除。",
+    "en": "Feature differences for an isolated weak pore and its blank (seed 142). Top row, full view, 40-pixel crop, blank and absolute difference. Bars, 5 pixels. Maps show channel RMS differences scaled by blank texture. Values indicate excess over the annulus. Bottom row, top score and frozen threshold. Solid boxes were retained and dashed boxes rejected.",
+    "source": "N15_F384_MLCE_three_seeds_return.tar.gz → F/S142/Visual/{normalized_maps,layer_responses.csv,candidate_calls.csv,pair_audit.csv}, S3 original SIM_G099_single_ellipse, SIM_G099_blank. Plotting_Scripts/case_data/{feature_measurements.csv,cases.json}.",
+    "script": "Plotting_Scripts/plot_cases.py"
+  },
+  "Fig10": {
+    "zh": "配对定位与误报警例（种子 142）。（a、b）同一锚点的双孔与宽单孔，仅 E1 同时正确。（c）另一宽单孔被 C、E1 和 F 误拆。（d、e）N60-B 定位两个弱孔，配对空白上仍有误报。十字为真值中心，彩框按窗内分数排序，下方为对应分数。标尺为 5 像素。",
+    "en": "Paired detections and false alarms (seed 142). (a, b) Only E1 correctly localizes both the pair and the matched wide pore. (c) C, E1 and F split another wide pore. (d, e) N60-B localizes both weak pores but also alerts on the blank. Crosses indicate reference centres. Box colours follow the scores below each crop. Bars, 5 pixels.",
+    "source": "N15_BC_NearPair_three_seeds_return.tar.gz, N15_E1_G384_three_seeds_return.tar.gz, N15_F384_MLCE_three_seeds_return.tar.gz, N60_B384_three_seeds_return.tar.gz, Pore_RT_H0_H_I384_three_seeds_return.tar.gz, S3 and Spacing_Blur panel images. Plotting_Scripts/case_data/{candidate_scores.csv,matched_outcomes.csv,cases.json}.",
+    "script": "Plotting_Scripts/plot_cases.py"
+  }
+}
