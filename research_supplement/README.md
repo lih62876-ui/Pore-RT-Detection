@@ -1,14 +1,16 @@
 # 焊缝射线图像气孔检测｜研究补充材料
 
-**Pore_RT · 中文论文第二版 · 六批归档 · 2026-12-28**
+**Pore_RT · 中文论文第二版 · 七批归档 · 2026-12-28**
 
 本目录用于追溯弱气孔检测与近邻单双孔分辨实验。论文主分析采用受控模拟射线图像，使用灰度 384 × 384 输入和 D-FINE-N 检测器。冻结分析日期为 2026-12-18。后续实验与主分析分开报告。
 
 **查论文结果**　[图表索引 CSV](figures/batch05/index.csv) · [正文表 3：开发集](figures/batch05/Tables/Table3.csv) · [正文表 5：单双孔](figures/batch05/Tables/Table5.csv) · [全部逐种子计数](evaluation/02_master_tables/table1_per_seed_counts.csv)
 
-**查实验材料**　[数据归档](data/archive_check_06.csv) · [模型权重](checkpoints/weight_check_06.csv) · [逐轮日志](logs/training_index_06.csv) · [预测结果](predictions/prediction_check_06.csv) · [划分](configs/batch04/dataset_splits_audit.csv)
+**查实验材料**　[归档及运行索引](data/07_nas_index.csv) · [训练划分](evaluation/07_splits.csv) · [已知问题与处理状态](GAPS.md)
 
-> 六批材料共 396 个登记文件，另有本说明。归档批次只表示材料提交顺序。主分析为 11 个方案 × 3 个种子，共 33 个模型。可在本地核验已有计数、表格和归档文件。完整训练复跑仍需授权数据、原工程、模型和环境。未据此报告真实工业底片的独立盲测性能。
+主分析覆盖 11 个方案、每个方案 3 个训练种子。此目录支持核对已归档的统计量、逐项计数和图表。完整训练与推理还需取得授权数据、权重及匹配的工程环境。论文没有据此报告真实工业底片独立盲测性能。
+
+七批共 416 个登记文件，含 409 个内容文件和 7 份校验清单。README 单独维护。第 6 节给出当前版本的核验方法。批次报告和旧索引保留原始登记状态。
 
 ## 1. 原始数据与处理后数据
 
@@ -27,6 +29,8 @@ Get-FileHash -Algorithm SHA256 -LiteralPath "已授权的归档文件路径"
 
 不得用同名但摘要不同的压缩包替代原件。真实底片、客户资料、账户信息及内部绝对路径留在受控位置。封存集只查既有分区登记，不开封、不读取标签、不计算内容摘要。
 
+**数据核查**　[原始数据核对表](evaluation/07_raw_data.csv)和[宽单孔映射](evaluation/07_rt11_wide.csv)补充了 820 项图像及配套记录与 33 个宽单孔编号的核查。
+
 ## 2. 数据处理、训练、推理、评价与绘图代码
 
 |环节|主要入口|
@@ -37,6 +41,8 @@ Get-FileHash -Algorithm SHA256 -LiteralPath "已授权的归档文件路径"
 |统计与制图|[逐项计数核查](code/batch03/check_counts.py) · [图表重绘入口](figures/batch05/replay.py) · [制表程序](figures/batch05/Plotting_Scripts/tables.py)|
 
 源码来源和原文件名分别见[第二批](code/batch02/sources.csv)、[第四批](code/batch04/sources.csv)、[第五批](code/batch05/sources.csv)。同名脚本可能属于不同实验阶段。训练前应在独立副本按原目录恢复匹配版本，核实第三方许可和本地改动。[训练与推理参数示例](BATCH_02.md)需配合对应的原工程、预检文件和数据使用。禁止直接向历史结果目录写入。
+
+**工程核查范围**　[RT10 复查记录](evaluation/07_review.csv)对应 31 个提示。265 个 Python 文件与 14 个 Shell 文件通过语法检查，另有 44 个文件仅核对摘要。[运行环境检查](evaluation/07_rt11_runtime.csv)验证了 CPU 算子。依赖和[历史路径](evaluation/07_rt11_paths.csv)仍需逐入口确认。
 
 ## 3. 权重、日志、预测及实验配置
 
@@ -50,13 +56,16 @@ Get-FileHash -Algorithm SHA256 -LiteralPath "已授权的归档文件路径"
 |N60-B、I|N60-B 将训练背景从 15 个扩充到 60 个，I 再叠加浅层增强。|
 |扩展实验|早期 J1、J2、K 和 J-P3 各 3 个模型。J-P3 对应第三批 J。新的 J1-B（MBQS）另行跟踪。|
 
-|材料|本机核查结果|查阅入口|
-|---|---|---|
-|45 个最终模型|论文主分析 33 个，扩展 12 个。B、C、D 共 9 个已匹配，余下主分析 24 个、扩展 12 个待核实。COCO 初始化权重另计，已匹配。|[模型来源](checkpoints/batch05/models.csv) · [最新状态](checkpoints/weight_check_06.csv) · [其他检查点](checkpoints/batch05/other_checkpoints.csv)|
-|53 份逐轮日志|主分析 32 份、扩展 12 份、早期 9 份，共 3,180 行。B 种子 42 缺逐轮记录。第六批补齐的 18 份独立 CSV 已计入汇总。|[逐份文件与摘要](logs/training_index_06.csv) · [合并明细](logs/batch05/epochs.csv)|
-|111 条预测登记|论文 78 条，扩展 33 条。84 条直接匹配，27 条由早期 J1/J2/K 的回传包逐项匹配。|[归档与成员](predictions/batch05/index.csv) · [最新状态](predictions/prediction_check_06.csv)|
+[归档索引](data/07_nas_index.csv)按 category 和 id 查询。243 项登记包含本节的权重、训练记录、预测和第 1 节的 32 个归档。其中 242 项标记 MATCH，B_S42 损失标记 RECOVERED_RT09。归档与成员分别登记。
 
-`file_match` 表示本机独立文件摘要一致，`member_match` 表示归档和成员摘要均一致，`pending` 表示本轮未确认。核对结果来自归档时的本机记录，不能证明服务器当前仍然保留每个文件。较早批次中的缺口说明保留作历史记录。
+|材料|当前覆盖范围|文件与来源|
+|---|---|---|
+|模型权重|主分析 33 份、扩展 12 份最终权重，另有 COCO 初始化权重 1 份。全部有摘要匹配记录。|[模型来源](checkpoints/batch05/models.csv) · [本机核查表](checkpoints/weight_check_06.csv) · [其他检查点](checkpoints/batch05/other_checkpoints.csv)|
+|逐轮训练记录|主分析 33 份、扩展 12 份、早期 9 份，共 54 份、3,240 行。|[汇总表](logs/batch05/epochs.csv)含 3,180 行，另读 [B_S42 的 60 行](logs/07_B_S42.csv)。[来源登记](logs/training_index_06.csv)中的 18 份独立 CSV 已纳入汇总。|
+|预测|主分析 78 条、扩展 33 条。84 条直接匹配，早期 J1、J2、K 的 27 条通过归档成员匹配。|[归档与成员](predictions/batch05/index.csv) · [本机核查表](predictions/prediction_check_06.csv)|
+|实验配置|按运行编号与种子对应。B_S42 独立配置与此前冻结配置表分开保存。|[独立配置](configs/07_B_S42.json) · [回传证据](evaluation/07_evidence.csv)|
+
+合并训练记录时，为独立损失表指定 run_scope 为 paper_v2、run_arm 为 B、run_seed 为 42，再按 epoch 对齐共有列。旧索引中的 file_match 表示独立文件匹配，member_match 表示压缩包和成员均匹配，pending 仅表示当次未确认。
 
 ## 4. 训练、开发与评价数据对应关系
 
@@ -68,9 +77,11 @@ Get-FileHash -Algorithm SHA256 -LiteralPath "已授权的归档文件路径"
 |近邻配对面板|40|1,080 对真双孔与宽单孔，加 40 张共享空白图，共 2,200 张|双孔完整定位和宽单孔误拆分别统计，同时正确要求同一对两侧均判对。|
 |历史回顾确认|40|480 张图，840 孔|沿用开发阈值，与配对面板共享背景及部分输入，不作为独立盲测。|
 
-[表 1](figures/batch05/Tables/Table1.csv)区分图像 ID 与去重后的输入。[背景编号](configs/background_split.csv)和[交集表](configs/batch04/overlap.csv)显示训练与开发、面板的登记背景 ID 无交集。[36 次运行核对](configs/batch04/run_audit.csv)覆盖主分析及 J-P3，未覆盖早期 J1/J2/K 的 9 次扩展运行。真实工件归属和授权须另核。
+[表 1](figures/batch05/Tables/Table1.csv)区分图像 ID 与去重后的输入。[背景编号](configs/background_split.csv)和[交集表](configs/batch04/overlap.csv)显示训练与开发、面板的登记背景 ID 无交集。真实工件归属和授权须另核。
 
 [冻结分析规则](configs/batch04/analysis_lock.json)采用中心距离除以孔半径不超过 1 的一对一匹配。复查可从[逐图结果](predictions/batch03/dev_films.csv)、[弱孔判定](predictions/batch03/weak104.csv)、[配对场景](predictions/batch03/per_scene.csv)及[面板空白图](predictions/batch03/blank_fp.csv)开始。表 3 的开发全图误报和表 5 的面板空白误报分母不同，例如 N60-B 分别为 0.926 与 1.450 个/图。
+
+**划分核查**　[45 组清单](evaluation/07_splits.csv)中 [主分析与 J-P3 的 36 组](configs/batch04/run_audit.csv)有第三批基准。J1、J2、K 的 9 组与同名训练登记表摘要匹配，尚缺 JK 压缩包逐图映射。[18 组视图核对](evaluation/07_rt11_coverage.csv)每组覆盖 1,440 个训练 ID。[开发集](evaluation/07_dev.csv)与训练集在已核编号中未见交叉。尚未完成全量像素排重，封存集未开启。
 
 ## 5. 论文图表与原始数值
 
@@ -343,59 +354,58 @@ Get-FileHash -Algorithm SHA256 -LiteralPath "已授权的归档文件路径"
 
 ## 6. 软件环境与复现步骤
 
-### 快速核查下载副本
+### 当前七批合并版核验
 
-从仓库主页选择 **Code → Download ZIP**，解压后进入 `research_supplement`。在 Windows 文件资源管理器地址栏输入 `powershell` 并回车。以下脚本只读归档，不加载模型。建议使用 Python 3.12，核查部分仅用标准库。其他系统可将 `py -3` 换为 `python3`。
+下载仓库 ZIP 并解压，进入 research_supplement，在地址栏输入 powershell 后回车。复制以下整段，使用 Python 3 标准库只读核验。成功时显示 `OK 416 registered files including 7 manifests`。此检查不读取外部归档，也不运行模型。
+
+第一批清单保留 GAPS.md 的初版摘要。下方程序先检查七份清单，再对 GAPS.md 使用本版 SHA-256，其余文件沿用原摘要。单独运行旧版 code/verify.py、check_archive.py 或第一批清单会报告 GAPS.md 差异。若当前命令报错，请检查下载版本、遗漏及换行变化，不要重新生成摘要覆盖原记录。
 
 ```powershell
-py -3 -B evaluation/batch04/check_archive.py
-py -3 -B verify_batch05.py
-py -3 -B evaluation/verify_06.py
-py -3 -B code/batch03/check_counts.py
-py -3 -B code/batch02/verify_batch.py
-py -3 -B code/verify.py
+@'
+from pathlib import Path
+from hashlib import sha256
+def check(data, expected, label):
+    if sha256(data).hexdigest() != expected:
+        raise SystemExit('Mismatch: ' + label)
+manifests = {'SHA256SUMS': '37d3a3dc25d402f119e43d7144882aac6a1a6e8f2920773bfabf70272954199f',
+             'SHA256SUMS_02': '2bd76d61ae2dd1d876af6c748c25a8eb7d9dd330b88c3085f5449171d785eae9',
+             'SHA256SUMS_03': '694f109da2ae343059449686d26961225988977642ed9d0f38a023bcbbc83cc8',
+             'SHA256SUMS_04': 'd404ccf9e5e5248218d79531bd3701c5914ecff04427b58989c28dd4821faabe',
+             'SHA256SUMS_05': '34f93a12b2bbf6b5567aa404ca26d03726aa84632d357600016b8fa09bb4b030',
+             'SHA256SUMS_06': '45dd73761c9876262d9da5242f63a6f1df138fe8969e0c9bceb693517101d9c6',
+             'SHA256SUMS_07': '2bf51c69b38b3c90c87bac4e2cd045851e006ccda6ad9709bcf6083f6f4251ea'}
+seen = set()
+for name, digest in manifests.items():
+    raw = Path(name).read_bytes()
+    check(raw, digest, name)
+    for line in raw.decode('utf-8-sig').splitlines():
+        expected, rel = line.split('  ', 1)
+        if rel in seen:
+            raise SystemExit('Duplicate: ' + rel)
+        seen.add(rel)
+        data = Path(rel).read_bytes()
+        if rel == 'GAPS.md':
+            expected = '09994bf76e9d59eb20a196a93f8d1e1d62699def7ec2a889d295f20130d626cf'
+
+        check(data, expected, rel)
+if len(seen) != 409 or 'GAPS.md' not in seen:
+    raise SystemExit('Unexpected file count')
+print('OK 416 registered files including 7 manifests')
+'@ | py -3 -B -
 ```
 
-|程序|预期结果|
+### 按需核对实验统计
+
+在同一目录运行下表命令。各脚本只核对所属批次的固定输入。第五、六批脚本读取原汇总中的 53 份日志，独立补回的 B_S42 由上方七批命令核验。
+
+|PowerShell 命令|核查范围|
 |---|---|
-|check_archive.py|前四批 270/270。该脚本不统计第五、六批。|
-|verify_batch05.py|98 个文件摘要、23 项输出、45 个最终模型登记、111 条预测、53 份日志。|
-|verify_06.py|26 个文件摘要、53 份逐轮记录、32 个外部归档登记及模型和预测计数。|
-|check_counts.py|主分析 33 × 17 = 561 项分子、分母与表格一致，J-P3 另核 51 项。|
-|verify_batch.py|89 个历史脚本、38 条配置记录。|
-|code/verify.py|187 项均值及早期 T3–T5 汇总核查通过。|
-
-### 核验六批文件清单
-
-396 个登记文件包括 390 个内容文件和 6 份校验清单。本 README 单独维护。下面的 PowerShell 命令先核对各清单本身，再逐个核对其登记的文件。若失败，先保留副本并查明版本、遗漏和换行差异，不要直接重新生成摘要。
-
-```powershell
-$manifests = @{
-    'SHA256SUMS' = '37d3a3dc25d402f119e43d7144882aac6a1a6e8f2920773bfabf70272954199f'
-    'SHA256SUMS_02' = '2bd76d61ae2dd1d876af6c748c25a8eb7d9dd330b88c3085f5449171d785eae9'
-    'SHA256SUMS_03' = '694f109da2ae343059449686d26961225988977642ed9d0f38a023bcbbc83cc8'
-    'SHA256SUMS_04' = 'd404ccf9e5e5248218d79531bd3701c5914ecff04427b58989c28dd4821faabe'
-    'SHA256SUMS_05' = '34f93a12b2bbf6b5567aa404ca26d03726aa84632d357600016b8fa09bb4b030'
-    'SHA256SUMS_06' = '45dd73761c9876262d9da5242f63a6f1df138fe8969e0c9bceb693517101d9c6'
-}
-$seen = @{}
-foreach ($name in $manifests.Keys) {
-    if ((Get-FileHash -LiteralPath $name -Algorithm SHA256 -ErrorAction Stop).Hash -ne $manifests[$name]) {
-        throw "Check manifest $name"
-    }
-    foreach ($line in (Get-Content -LiteralPath $name -Encoding UTF8 -ErrorAction Stop)) {
-        $pair = $line -split '  ', 2
-        $file = $pair[1]
-        if ($seen.ContainsKey($file)) { throw "Duplicate $file" }
-        if ((Get-FileHash -LiteralPath $file -Algorithm SHA256 -ErrorAction Stop).Hash -ne $pair[0]) {
-            throw "Check file $file"
-        }
-        $seen[$file] = $true
-    }
-}
-if ($seen.Count -ne 390) { throw "Check file count" }
-Write-Output "OK 396 registered files including 6 manifests"
-```
+|`py -3 -B -c "import runpy; runpy.run_path('evaluation/replay.py')['audit']()"`|187 项均值|
+|`py -3 -B evaluation/check_tables.py`|早期 T3–T5 汇总|
+|`py -3 -B code/batch02/verify_batch.py`|89 个历史脚本与 38 条配置记录|
+|`py -3 -B code/batch03/check_counts.py`|主分析 561 项及 J-P3 的 51 项计数|
+|`py -3 -B verify_batch05.py`|98 个文件摘要及图表、模型、预测、日志登记|
+|`py -3 -B evaluation/verify_06.py`|26 个文件摘要、逐轮记录、外部归档、模型与预测计数|
 
 ### 从归档数值重绘图表
 
@@ -409,30 +419,22 @@ $python = Join-Path $envDir "Scripts\python.exe"
 & $python -B figures/batch05/replay.py all
 ```
 
-脚本将生成物和 `verification.csv` 写入 `research_reproduced` 下的新目录。原归档的 Windows 记录为 23 项字节一致。另一次 Linux 复核使用 NumPy 2.3.5、pandas 2.2.3、SciPy 1.17.0、Matplotlib 3.10.8、Pillow 13.0.0，9 张正文表逐字节一致，3 张补表单元格一致，11 张 PNG 像素有差异，脚本因此以非零状态退出。差异原因尚未隔离，原图已保留。重绘使用既有统计和病例，不运行训练或重新选例。
+脚本将生成物和 `verification.csv` 写入 `research_reproduced` 下的新目录。原归档的 Windows 记录为 23 项字节一致。另一次 Linux 复核使用 NumPy 2.3.5、pandas 2.2.3、SciPy 1.17.0、Matplotlib 3.10.8、Pillow 13.0.0，9 张正文表逐字节一致，3 张补表单元格一致，图像复核未通过，脚本以非零状态退出，详见 [GAPS.md](GAPS.md)。重绘使用既有统计和病例，不运行训练或重新选例。
 
 训练环境另见[运行版本](environment/runtime.csv)和[依赖来源](environment/batch04/sources.csv)。早期 CPU、D-FINE GPU 和图表复核环境分开管理。
 
 ## 7. 已知问题、失败实验与待补材料
 
-|项目|证据、影响及恢复办法|
-|---|---|
-|双孔检出与宽孔误拆|[误拆分解](evaluation/batch03/false_splitting_decomposition.csv)和[配对表](figures/batch05/Tables/Table5.csv)同时保留增益和代价。只看双孔检出率会高估分辨能力。|
-|历史失败与负结果|早期评分分解在 `SIM_G010_blank` 无法唯一匹配框与分数，首次失败日志未找到。保留 R2 对齐工具，另查作业输出及备份。[早期对照](evaluation/batch03/table5_confirmation40_and_early_baselines.csv)含 CPU 和频域重评分等不同口径的结果。SFIF 原始运行与失败重试记录仍待追溯。|
-|模型与配置|论文主分析 24 份及扩展 12 份最终权重待训练机或备份核对。B 种子 42 的逐轮日志及独立冻结配置未在已收归档定位，不能由最终权重还原损失曲线。|
-|环境与依赖|N60-B 三次运行缺直接记录的源码提交号。完整训练工程、原始作业命令、驱动及环境锁需查原工作区。当前机器版本不能代替历史版本。|
-|标注与数据边界|420 个孔中 125 个缺可靠强弱分层，不能直接当作强孔。部分病例仅保留响应差异图，未保留全部通道激活。真实底片工件级复核、授权及独立验证仍待完成。|
-|后续工作|[J-P3 逐种子结果](evaluation/batch03/J_per_seed.csv)与主表分开。J1-B（MBQS）仅见运行包线索，实际运行状态和结果待回传。不得用早期 J1 结果替代。|
+[已知问题与处理状态](GAPS.md)列出已解决、部分解决和未解决事项，附失败证据及负结果。引用数据时请区分文件完整性、实验可运行性与独立验证。
 
-未定位的材料需先核实原始来源，再登记缺失原因与可恢复性。保留失败、重复与不利结果。不得覆盖历史记录、用补跑冒充原始结果或改变论文结论。
-
-## 附录 · 六批交付记录
+## 附录 · 七批交付记录
 
 |批次|文件数（含清单）|材料说明|清单|
 |---|---:|---|---|
-|01|37|[早期图表与汇总](FIGURE_INDEX.md) · [初始缺口](GAPS.md)|[SHA256SUMS](SHA256SUMS)|
+|01|37|[早期图表与汇总](FIGURE_INDEX.md) · [问题跟踪](GAPS.md)|[SHA256SUMS](SHA256SUMS)|
 |02|96|[代码与配置](BATCH_02.md)|[SHA256SUMS_02](SHA256SUMS_02)|
 |03|61|[训练、逐图及逐场景评价](BATCH_03.md)|[SHA256SUMS_03](SHA256SUMS_03)|
 |04|76|[历史代码、划分审计与恢复清单](BATCH_04.md)|[SHA256SUMS_04](SHA256SUMS_04)|
 |05|99|[中文第二版图表、脚本及扩展实验](BATCH_05.md)|[SHA256SUMS_05](SHA256SUMS_05)|
 |06|27|[本机核查与新增逐轮日志](BATCH_06.md)|[SHA256SUMS_06](SHA256SUMS_06)|
+|07|20|[NAS 核查、补回日志与配置、数据划分及工程检查](BATCH_07.md)|[SHA256SUMS_07](SHA256SUMS_07)|
