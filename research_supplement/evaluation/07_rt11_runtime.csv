@@ -1,0 +1,7 @@
+﻿probe,result
+torch_cpu,OK
+defusedxml,NOT_INSTALLED
+rich,NOT_INSTALLED
+timm,NOT_INSTALLED
+matplotlib,NOT_INSTALLED
+wandb,NOT_INSTALLED

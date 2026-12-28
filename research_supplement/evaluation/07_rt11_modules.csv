@@ -1,0 +1,13 @@
+﻿module,result,candidates
+confirm_hard,LOCAL_CANDIDATE,Pore_RT_N15_BlankSampler384_S42/confirm_hard.py|Pore_RT_N15_BlankSampler384_S42 (1)/confirm_hard.py
+defusedxml,NOT_VISIBLE,
+e2_pilot,LOCAL_CANDIDATE,Pore_RT_Checkpoint_20261127_S3/Pore_RT_Checkpoint_S3/02_E2/Pore_RT_E2_Pilot/e2_pilot.py|Pore_RT_Checkpoint_20261127_S3/Pore_RT_Checkpoint_S3/03_Current/Pore_RT_S1/work/e2_pilot/e2_pilot.py
+infer_bc,LOCAL_CANDIDATE,Pore_RT_N15_BC_NearPair_S42/infer_bc.py
+infer_panel,LOCAL_CANDIDATE,Pore_RT_NearPair_Spacing_Blur/infer_panel.py
+matplotlib,NOT_VISIBLE,
+rich,NOT_VISIBLE,
+round2_runtime,LOCAL_CANDIDATE,Pore_RT_Checkpoint_20261127_S3/Pore_RT_Checkpoint_S3/02_E2/Pore_RT_E2_Pilot/round2_runtime.py|Pore_RT_Checkpoint_20261127_S3/Pore_RT_Checkpoint_S3/03_Current/Pore_RT_S1/work/e2_pilot/round2_runtime.py
+score_bc,LOCAL_CANDIDATE,Pore_RT_N15_BC_NearPair_S42/score_bc.py
+score_confirmation,LOCAL_CANDIDATE,Pore_RT_DFINE_N15_ABC_Confirmation/score_confirmation.py|Pore_RT_DFINE_N15_Confirmation/score_confirmation.py
+timm,NOT_VISIBLE,
+wandb,NOT_VISIBLE,

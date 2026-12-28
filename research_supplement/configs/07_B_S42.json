@@ -1,0 +1,42 @@
+{
+  "model": "D-FINE-N",
+  "comparison": "N15 IoU50 detector ablation",
+  "stride8": false,
+  "sqrt_quality": false,
+  "reused_model_sha256": null,
+  "ablation_code_sha256": "47088eb0d86b368beda6489e016c80a991969ac638aa56a14a146e012f64d4b3",
+  "arm": "B",
+  "seed": 42,
+  "precision": "FP32",
+  "epochs": 60,
+  "batch_size": 8,
+  "views_per_epoch": 1440,
+  "optimizer": "AdamW",
+  "backbone_lr": 1e-05,
+  "head_lr": 0.0001,
+  "weight_decay": 0.0001,
+  "gradient_clip": 0.1,
+  "checkpoint": "final epoch",
+  "input_size": 384,
+  "primary_iou": 0.5,
+  "fp_budgets": [
+    1.0
+  ],
+  "verify_only": false,
+  "device": "cuda",
+  "cuda": "12.6",
+  "source_commit": "956d1709314c2c6a4df6f34de232054578a7449f",
+  "source_tree_sha256": "b458bbfb6e500cfe53fc2b47bcd39b28f0c7acf38d8b1f33c383cab806d5a1d5",
+  "coco_sha256": "41973938d2784d38a9836990d805b8392855ebf611aba55f0f7add90e110744c",
+  "s3_source_lock_sha256": "44d494b2270604b86d95a548209139393dfec06e60cac7721cf5d75a22bc3495",
+  "training_code_sha256": "b55057fe62a1473a06689299f8802fe4e54ea8806f5fa566345fe453a439b802",
+  "packages": {
+    "torch": "2.8.0+cu126",
+    "torchvision": "0.23.0+cu126",
+    "numpy": "2.5.4",
+    "pandas": "2.2.3",
+    "scipy": "1.18.1",
+    "Pillow": "13.0.0",
+    "scikit-learn": "1.8.0"
+  }
+}
