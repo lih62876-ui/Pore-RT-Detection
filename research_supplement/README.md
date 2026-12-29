@@ -1,6 +1,6 @@
 # 焊缝射线图像气孔检测｜研究补充材料
 
-**Pore_RT · 中文论文第二版 · 八批归档 · 2026-12-28**
+**Pore_RT · 中文论文第二版 · 九批归档 · 2026-12-29**
 
 本目录用于追溯弱气孔检测与近邻单双孔分辨实验。论文主分析采用受控模拟射线图像，使用灰度 384 × 384 输入和 D-FINE-N 检测器。冻结分析日期为 2026-12-18。后续实验与主分析分开报告。
 
@@ -10,7 +10,9 @@
 
 主分析覆盖 11 个方案、每个方案 3 个训练种子。此目录支持核对已归档的统计量、逐项计数和图表。完整训练与推理还需取得授权数据、权重及匹配的工程环境。论文没有据此报告真实工业底片独立盲测性能。
 
-八批共 431 个登记文件，含 423 个内容文件和 8 份校验清单。README 单独维护。第 6 节给出当前版本的核验方法。批次报告和旧索引保留原始登记状态。
+**第九批**　[44 件清单](evaluation/09_manifest44.csv) · [历史六图生成依据](figures/09_generation.md) · [逐框匹配与复算](BATCH_09.md) · [120 锚点](evaluation/09_anchors.csv) · [空片](evaluation/09_blanks.csv) · [阈值](evaluation/09_thresholds.csv)
+
+九批共 489 个登记文件，含 480 个内容文件和 9 份校验清单。README 单独维护。第 6 节给出当前版本的核验方法。批次报告和旧索引保留原始登记状态。
 
 ## 1. 原始数据与处理后数据
 
@@ -358,11 +360,11 @@ Get-FileHash -Algorithm SHA256 -LiteralPath "已授权的归档文件路径"
 
 [P40 软件版本与独立重建步骤](environment/08_setup.md) · [第八批工程覆盖范围](BATCH_08.md)
 
-### 当前八批合并版核验
+### 当前九批合并版核验
 
-下载仓库 ZIP 并解压，进入 research_supplement，在地址栏输入 powershell 后回车。复制以下整段，使用 Python 3 标准库只读核验。成功时显示 `OK 431 registered files including 8 manifests`。此检查不读取外部归档，也不运行模型。
+下载仓库 ZIP 并解压，进入 research_supplement，在地址栏输入 powershell 后回车。复制以下整段，使用 Python 3 标准库只读核验。成功时显示 `OK 489 registered files including 9 manifests`。此检查不读取外部归档，也不运行模型。
 
-第一批清单保留 GAPS.md 的初版摘要。下方程序先检查八份清单，再对 GAPS.md 使用本版 SHA-256，其余文件沿用原摘要。单独运行旧版 code/verify.py、check_archive.py 或第一批清单会报告 GAPS.md 差异。若当前命令报错，请检查下载版本、遗漏及换行变化，不要重新生成摘要覆盖原记录。
+第一批清单保留 GAPS.md 的初版摘要。下方程序先检查九份清单，再对 GAPS.md 使用本版 SHA-256，其余文件沿用原摘要。单独运行旧版 code/verify.py、check_archive.py 或第一批清单会报告 GAPS.md 差异。若当前命令报错，请检查下载版本、遗漏及换行变化，不要重新生成摘要覆盖原记录。
 
 ```powershell
 @'
@@ -378,7 +380,8 @@ manifests = {'SHA256SUMS': '37d3a3dc25d402f119e43d7144882aac6a1a6e8f2920773bfabf
              'SHA256SUMS_05': '34f93a12b2bbf6b5567aa404ca26d03726aa84632d357600016b8fa09bb4b030',
              'SHA256SUMS_06': '45dd73761c9876262d9da5242f63a6f1df138fe8969e0c9bceb693517101d9c6',
              'SHA256SUMS_07': '2bf51c69b38b3c90c87bac4e2cd045851e006ccda6ad9709bcf6083f6f4251ea',
-             'SHA256SUMS_08': '2d4c9d59dbebe078efc8b7f84abf360cbf125b1bf5dfbc2695f1c435e65b6f9c'}
+             'SHA256SUMS_08': '2d4c9d59dbebe078efc8b7f84abf360cbf125b1bf5dfbc2695f1c435e65b6f9c',
+             'SHA256SUMS_09': '8510e3e68c58b1aa45194be6225fe72767bc949e97b9d34b4e938d2598298cc7'}
 seen = set()
 for name, digest in manifests.items():
     raw = Path(name).read_bytes()
@@ -390,18 +393,18 @@ for name, digest in manifests.items():
         seen.add(rel)
         data = Path(rel).read_bytes()
         if rel == 'GAPS.md':
-            expected = 'b7fad4a4ab7dac9b882c4869ff477c89d38f4c88536f308dcc73b58e8f957902'
+            expected = 'c1db81f5e55b35743e49e2011f223fe644f5f56242505169b914e71189eb00bf'
 
         check(data, expected, rel)
-if len(seen) != 423 or 'GAPS.md' not in seen:
+if len(seen) != 480 or 'GAPS.md' not in seen:
     raise SystemExit('Unexpected file count')
-print('OK 431 registered files including 8 manifests')
+print('OK 489 registered files including 9 manifests')
 '@ | py -3 -B -
 ```
 
 ### 按需核对实验统计
 
-在同一目录运行下表命令。各脚本只核对所属批次的固定输入。第五、六批脚本读取原汇总中的 53 份日志，独立补回的 B_S42 由上方八批命令核验。
+在同一目录运行下表命令。各脚本只核对所属批次的固定输入。第五、六批脚本读取原汇总中的 53 份日志，独立补回的 B_S42 由上方九批命令核验。
 
 |PowerShell 命令|核查范围|
 |---|---|
@@ -432,7 +435,7 @@ $python = Join-Path $envDir "Scripts\python.exe"
 
 [已知问题与处理状态](GAPS.md)列出已解决、部分解决和未解决事项，附失败证据及负结果。引用数据时请区分文件完整性、实验可运行性与独立验证。
 
-## 附录 · 八批交付记录
+## 附录 · 九批交付记录
 
 |批次|文件数（含清单）|材料说明|清单|
 |---|---:|---|---|
@@ -444,3 +447,4 @@ $python = Join-Path $envDir "Scripts\python.exe"
 |06|27|[本机核查与新增逐轮日志](BATCH_06.md)|[SHA256SUMS_06](SHA256SUMS_06)|
 |07|20|[NAS 核查、补回日志与配置、数据划分及工程检查](BATCH_07.md)|[SHA256SUMS_07](SHA256SUMS_07)|
 |08|15|[工程源码、训练锁及环境快照](BATCH_08.md)|[SHA256SUMS_08](SHA256SUMS_08)|
+|09|58|[原始清单、六图依据、逐框配对及阈值复核](BATCH_09.md)|[SHA256SUMS_09](SHA256SUMS_09)|
